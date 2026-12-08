@@ -21,10 +21,10 @@ This package adds historical major-version skins and classic extra skins to the 
 
 ## Included Agent Skins
 
-- `otrs-2_0` — **OTRS 2 (Classic Blue)**: Classic OTRS 2 blue palette and sharp corners.
-- `otrs-3_0` — **OTRS 3 (Classic Gradient)**: Classic dark gradient header and OTRS 3 orange accents.
-- `otrs-4_0` — **OTRS 4 (Flat Classic)**: Flat `#333` header with orange accent bar.
-- `otrs-5_0` — **OTRS 5 (Flat Modern)**: Refined flat OTRS 5 look.
+- `otrs-2_0` — **OTRS 2.0 (Classic Blue)**: Classic OTRS 2.0 blue palette and sharp corners.
+- `otrs-3_0` — **OTRS 3.0 (Classic Gradient)**: Classic dark gradient header and OTRS 3.0 orange accents.
+- `otrs-4_0` — **OTRS 4.0 (Flat Classic)**: Flat `#333` header with orange accent bar.
+- `otrs-5_0` — **OTRS 5.0 (Flat Modern)**: Refined flat OTRS 5.0 look.
 - `znuny-6_0` — **Znuny 6.0 (Classic LTS)**: Classic Znuny 6.0–6.5 LTS look.
 - `znuny-7_0` — **Znuny 7.0 (First Redesign)**: Warm `#251c17` secondary palette and `#fbfafa` background from Znuny 7.0–7.2.
 - `znuny-6_0-highcontrast` — **Znuny 6.0 High Contrast**: High-contrast accessibility skin from Znuny 6.x.

@@ -1,49 +1,49 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <otrs_config version="2.0" init="Application">
     <Setting Name="Loader::Agent::Skin###010-otrs-2_0" Required="0" Valid="1">
-        <Description Translatable="1">Classic OTRS 2 blue skin adapted for the Znuny 7.5 agent interface.</Description>
+        <Description Translatable="1">Classic OTRS 2.0 blue skin adapted for the Znuny 7.5 agent interface.</Description>
         <Navigation>Frontend::Base::Loader</Navigation>
         <Value>
             <Hash>
                 <Item Key="InternalName">otrs-2_0</Item>
-                <Item Key="VisibleName" Translatable="1">OTRS 2 (Classic Blue)</Item>
-                <Item Key="Description" Translatable="1">Classic OTRS 2 blue skin adapted for Znuny 7.5.</Item>
+                <Item Key="VisibleName" Translatable="1">OTRS 2.0 (Classic Blue)</Item>
+                <Item Key="Description" Translatable="1">Classic OTRS 2.0 blue skin adapted for Znuny 7.5.</Item>
                 <Item Key="HomePage">https://github.com/dennykorsukewitz/Znuny-SkinCollection</Item>
             </Hash>
         </Value>
     </Setting>
     <Setting Name="Loader::Agent::Skin###020-otrs-3_0" Required="0" Valid="1">
-        <Description Translatable="1">Classic OTRS 3 gradient skin adapted for the Znuny 7.5 agent interface.</Description>
+        <Description Translatable="1">Classic OTRS 3.0 gradient skin adapted for the Znuny 7.5 agent interface.</Description>
         <Navigation>Frontend::Base::Loader</Navigation>
         <Value>
             <Hash>
                 <Item Key="InternalName">otrs-3_0</Item>
-                <Item Key="VisibleName" Translatable="1">OTRS 3 (Classic Gradient)</Item>
-                <Item Key="Description" Translatable="1">Classic OTRS 3 gradient header skin adapted for Znuny 7.5.</Item>
+                <Item Key="VisibleName" Translatable="1">OTRS 3.0 (Classic Gradient)</Item>
+                <Item Key="Description" Translatable="1">Classic OTRS 3.0 gradient header skin adapted for Znuny 7.5.</Item>
                 <Item Key="HomePage">https://github.com/dennykorsukewitz/Znuny-SkinCollection</Item>
             </Hash>
         </Value>
     </Setting>
     <Setting Name="Loader::Agent::Skin###030-otrs-4_0" Required="0" Valid="1">
-        <Description Translatable="1">Flat OTRS 4 skin adapted for the Znuny 7.5 agent interface.</Description>
+        <Description Translatable="1">Flat OTRS 4.0 skin adapted for the Znuny 7.5 agent interface.</Description>
         <Navigation>Frontend::Base::Loader</Navigation>
         <Value>
             <Hash>
                 <Item Key="InternalName">otrs-4_0</Item>
-                <Item Key="VisibleName" Translatable="1">OTRS 4 (Flat Classic)</Item>
-                <Item Key="Description" Translatable="1">Flat OTRS 4 skin adapted for Znuny 7.5.</Item>
+                <Item Key="VisibleName" Translatable="1">OTRS 4.0 (Flat Classic)</Item>
+                <Item Key="Description" Translatable="1">Flat OTRS 4.0 skin adapted for Znuny 7.5.</Item>
                 <Item Key="HomePage">https://github.com/dennykorsukewitz/Znuny-SkinCollection</Item>
             </Hash>
         </Value>
     </Setting>
     <Setting Name="Loader::Agent::Skin###040-otrs-5_0" Required="0" Valid="1">
-        <Description Translatable="1">Flat OTRS 5 skin adapted for the Znuny 7.5 agent interface.</Description>
+        <Description Translatable="1">Flat OTRS 5.0 skin adapted for the Znuny 7.5 agent interface.</Description>
         <Navigation>Frontend::Base::Loader</Navigation>
         <Value>
             <Hash>
                 <Item Key="InternalName">otrs-5_0</Item>
-                <Item Key="VisibleName" Translatable="1">OTRS 5 (Flat Modern)</Item>
-                <Item Key="Description" Translatable="1">Flat OTRS 5 skin adapted for Znuny 7.5.</Item>
+                <Item Key="VisibleName" Translatable="1">OTRS 5.0 (Flat Modern)</Item>
+                <Item Key="Description" Translatable="1">Flat OTRS 5.0 skin adapted for Znuny 7.5.</Item>
                 <Item Key="HomePage">https://github.com/dennykorsukewitz/Znuny-SkinCollection</Item>
             </Hash>
         </Value>
