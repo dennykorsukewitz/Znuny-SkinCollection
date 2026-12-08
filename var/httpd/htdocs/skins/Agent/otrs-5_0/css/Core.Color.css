@@ -1,0 +1,19 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from the palette of the original skin "otrs-5_0" (Znuny OTRS 5.0).
+ * Maps the accent colors onto the Znuny 7.5 CSS variables.
+ * --primary-color-darker: hover color of the original skin.
+ */
+
+:root {
+    --primary-color: #FF9922;
+    --primary-color-darker: #FF7722;
+    --primary-color-rgb: rgba(255, 153, 34, 0.2);
+}
