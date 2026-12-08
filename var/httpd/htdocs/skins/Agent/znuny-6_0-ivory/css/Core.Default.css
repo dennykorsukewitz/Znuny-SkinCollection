@@ -17,6 +17,21 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
         border-bottom: 2px solid #69bfcc;
     }
 
+    .WidgetSimple {
+        border: 1px solid #d8d5ca;
+    }
+
+    .WidgetSimple > .Header,
+    .WidgetSimple.Collapsed.AnimationRunning > .Header {
+        background: #eef5f6;
+        border-bottom: 1px solid #d8d5ca;
+    }
+
+    .WidgetSimple > .Header h2,
+    .WidgetSimple > .Header h3 {
+        color: #265d66;
+    }
+
     a,
     span.Pagination a:hover {
         color: #265d66;

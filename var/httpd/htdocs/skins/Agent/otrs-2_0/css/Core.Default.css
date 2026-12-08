@@ -7,20 +7,32 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 */
 
 /**
- * @package     Skin "OTRS 2 (Classic Blue)"
- * @section     Header & Layout Overrides
+ * @package     Skin "OTRS 2.0 (Classic Blue)"
+ * @section     Header, Widgets, Tables & Controls
  */
 
 @media screen, projection, tv, handheld {
 
+    body {
+        font-family: Verdana, Arial, Helvetica, sans-serif;
+        font-size: 12px;
+        color: #002244;
+    }
+
     #Header {
         background: #bbddff;
+        padding: 10px var(--padding-lg) !important;
         border-bottom: 2px solid #557799;
     }
 
     #Navigation > li > a {
         color: #002244;
-        font-weight: var(--semi-bold);
+        font-weight: var(--bold);
+    }
+
+    #Navigation > li > a:after {
+        bottom: -10px;
+        background: #002244;
     }
 
     #Navigation > li:hover > a,
@@ -28,35 +40,83 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
         color: #002244;
     }
 
-    #Navigation > .Active > ul {
+    #Navigation > .Active > ul,
+    .UserAvatar_submenu,
+    .dropdown-menu {
         background: #ffffff;
         border: 1px solid #557799;
+        border-radius: 2px;
+        box-shadow: 0 2px 6px rgba(0, 34, 68, 0.2);
     }
 
-    #Navigation > .Active > ul > li:hover > a {
+    #Navigation > .Active > ul > li:hover > a,
+    .dropdown-item:hover {
         background: #bbddff;
         color: #002244;
     }
 
     .WidgetSimple {
         border: 1px solid #99bbdd;
+        border-radius: 2px;
+        box-shadow: none;
     }
 
-    .WidgetSimple > .Header {
+    .WidgetSimple > .Header,
+    .WidgetSimple.Collapsed.AnimationRunning > .Header {
         background: #bbddff;
         border-bottom: 1px solid #99bbdd;
+        border-radius: 0;
     }
 
     .WidgetSimple > .Header h2,
     .WidgetSimple > .Header h3 {
         color: #002244;
+        font-weight: var(--bold);
+    }
+
+    .DataTable,
+    .TableSmall {
+        border: 1px solid #99bbdd;
+        border-collapse: collapse;
     }
 
     .DataTable thead th,
     .TableSmall thead th {
         background: #bbddff;
         color: #002244;
-        border-bottom: 1px solid #557799;
+        border: 1px solid #99bbdd;
+        border-bottom: 2px solid #557799;
+        padding: 6px 8px;
+        font-weight: var(--bold);
+    }
+
+    .DataTable tbody td,
+    .TableSmall tbody td {
+        border: 1px solid #c8ddf0;
+        padding: 5px 8px;
+    }
+
+    .DataTable:not(#ArticleTable) tbody tr:hover td,
+    .TableSmall tbody tr:hover td {
+        background: #ddeeff;
+    }
+
+    .CallForAction,
+    .btn-main,
+    .btn-primary {
+        border-radius: 2px;
+        border: 1px solid #002244;
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="password"],
+    input[type="email"],
+    textarea,
+    select {
+        border-radius: 2px;
+        border-color: #7799bb;
     }
 
 }

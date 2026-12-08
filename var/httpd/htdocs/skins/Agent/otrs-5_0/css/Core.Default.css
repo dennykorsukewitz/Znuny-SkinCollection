@@ -7,16 +7,27 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 */
 
 /**
- * @package     Skin "OTRS 5 (Flat Modern)"
- * @section     Header & Layout Overrides
+ * @package     Skin "OTRS 5.0 (Flat Modern)"
+ * @section     Header, Widgets, Tables & Controls
  */
 
 @media screen, projection, tv, handheld {
 
+    body {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 13px;
+    }
+
     #Header {
         background: #333333;
         color: #ffffff;
+        padding: 15px var(--padding-lg) !important;
         border-bottom: 2px solid #f3960d;
+    }
+
+    #Navigation > li > a:after {
+        bottom: -15px;
+        background: #f3960d;
     }
 
     #Navigation > .Active > ul,
@@ -25,6 +36,7 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
         background: #333333;
         color: #ffffff;
         border: 1px solid #4d4d4d;
+        border-radius: 3px;
     }
 
     #Navigation > .Active > ul > li:hover > a,
@@ -35,11 +47,44 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 
     .WidgetSimple {
         border: 1px solid #dddddd;
+        border-radius: 4px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
     }
 
-    .WidgetSimple > .Header {
+    .WidgetSimple > .Header,
+    .WidgetSimple.Collapsed.AnimationRunning > .Header {
         background: #f5f5f5;
         border-bottom: 1px solid #dddddd;
+        border-radius: 3px 3px 0 0;
+    }
+
+    .DataTable thead th,
+    .TableSmall thead th {
+        background: #f0f0f0;
+        border-bottom: 1px solid #dddddd;
+        padding: 8px 12px;
+    }
+
+    .DataTable tbody td,
+    .TableSmall tbody td {
+        padding: 8px 12px;
+    }
+
+    .DataTable:not(#ArticleTable) tbody tr:hover td,
+    .TableSmall tbody tr:hover td {
+        background: #fff3e0;
+    }
+
+    .CallForAction,
+    .btn-main,
+    .btn-primary,
+    input[type="text"],
+    input[type="number"],
+    input[type="password"],
+    input[type="email"],
+    textarea,
+    select {
+        border-radius: 3px;
     }
 
 }

@@ -7,16 +7,27 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 */
 
 /**
- * @package     Skin "OTRS 3 (Classic Gradient)"
- * @section     Header & Widget Overrides
+ * @package     Skin "OTRS 3.0 (Classic Gradient)"
+ * @section     Header, Widgets, Tables & Controls
  */
 
 @media screen, projection, tv, handheld {
 
+    body {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        font-size: 13px;
+    }
+
     #Header {
         background: linear-gradient(to bottom, #000000 0%, #0f0f0f 1%, #4a4a4a 100%);
         color: #ffffff;
+        padding: 14px var(--padding-lg) !important;
         border-bottom: 2px solid #ff9922;
+    }
+
+    #Navigation > li > a:after {
+        bottom: -14px;
+        background: #ff9922;
     }
 
     #Navigation > .Active > ul,
@@ -25,6 +36,7 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
         background: #333333;
         color: #ffffff;
         border: 1px solid #555555;
+        border-radius: 2px;
     }
 
     #Navigation > .Active > ul > li:hover > a,
@@ -35,17 +47,51 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 
     .WidgetSimple {
         border: 1px solid #cccccc;
+        border-radius: 3px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
     }
 
-    .WidgetSimple > .Header {
+    .WidgetSimple > .Header,
+    .WidgetSimple.Collapsed.AnimationRunning > .Header {
         background: linear-gradient(to bottom, #f5f5f5 0%, #e0e0e0 100%);
         border-bottom: 1px solid #cccccc;
+        border-radius: 2px 2px 0 0;
+    }
+
+    .DataTable,
+    .TableSmall {
+        border: 1px solid #cccccc;
     }
 
     .DataTable thead th,
     .TableSmall thead th {
         background: linear-gradient(to bottom, #f2f2f2 0%, #dcdcdc 100%);
-        border-bottom: 1px solid #cccccc;
+        border-bottom: 1px solid #bbbbbb;
+        padding: 7px 10px;
+    }
+
+    .DataTable tbody td,
+    .TableSmall tbody td {
+        border-bottom: 1px solid #e4e4e4;
+        padding: 7px 10px;
+    }
+
+    .btn-primary,
+    .CallForAction.Primary {
+        background: linear-gradient(to bottom, #ffaa33 0%, #e57b00 100%);
+        border: 1px solid #c96a00;
+        border-radius: 3px;
+    }
+
+    .CallForAction,
+    .btn-main,
+    input[type="text"],
+    input[type="number"],
+    input[type="password"],
+    input[type="email"],
+    textarea,
+    select {
+        border-radius: 3px;
     }
 
 }
