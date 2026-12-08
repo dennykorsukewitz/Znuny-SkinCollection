@@ -1,0 +1,77 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * @package     Skin "High Contrast"
+ * @section     Accessibility Overrides
+ */
+
+@media screen, projection, tv, handheld {
+
+    * {
+        text-shadow: none !important;
+    }
+
+    #Header {
+        background: #000000;
+        color: #ffffff;
+        border-bottom: 3px solid #049e35;
+    }
+
+    #Navigation > .Active > ul,
+    .UserAvatar_submenu,
+    .dropdown-menu {
+        background: #000000;
+        color: #ffffff;
+        border: 2px solid #ffffff;
+    }
+
+    #Navigation > .Active > ul > li:hover > a,
+    .dropdown-item:hover {
+        background: #049e35;
+        color: #ffffff;
+    }
+
+    .WidgetSimple,
+    div.DnDUpload {
+        border: 1px solid #000000;
+    }
+
+    .WidgetSimple > .Header,
+    .WidgetSimple.Collapsed.AnimationRunning > .Header {
+        background: #333333;
+        color: #ffffff;
+    }
+
+    .WidgetSimple > .Header *,
+    .WidgetSimple > .Header h2,
+    .WidgetSimple > .Header h3,
+    .DataTable thead th,
+    .DataTable thead th a {
+        color: #ffffff;
+    }
+
+    .DataTable,
+    .DataTable thead th,
+    .DataTable tbody td,
+    .TableSmall,
+    .TableSmall thead th,
+    .TableSmall tbody td {
+        border-color: #000000;
+    }
+
+    a:focus,
+    button:focus,
+    input:focus,
+    select:focus,
+    textarea:focus {
+        outline: 2px solid #000000;
+        outline-offset: 1px;
+    }
+
+}

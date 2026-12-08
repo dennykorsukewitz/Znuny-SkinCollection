@@ -1,0 +1,39 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * @package     Skin "Slim (Classic)"
+ * @section     Vars
+ */
+
+:root {
+    --main-page-padding: 12px;
+    --padding-xxl: 20px;
+    --padding-xl: 16px;
+    --padding-lg: 10px;
+    --padding-md: 8px;
+    --padding-sm: 6px;
+    --padding-xs: 4px;
+
+    --margin-xxl: 20px;
+    --margin-xl: 16px;
+    --margin-lg: 12px;
+    --margin-md: 10px;
+    --margin-sm: 6px;
+    --margin-xs: 4px;
+
+    --gap-lg: 18px;
+    --gap-md: 12px;
+    --gap-md-sm: 10px;
+    --gap-sm: 6px;
+    --gap-xs: 4px;
+
+    --widget-margin: 10px;
+    --table-tr-line-hight: 30px;
+    --btn-min-height: 30px;
+}

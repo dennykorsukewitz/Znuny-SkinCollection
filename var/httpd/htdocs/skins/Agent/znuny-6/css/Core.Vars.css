@@ -1,0 +1,31 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * @package     Skin "Znuny 6 (Classic LTS)"
+ * @section     Vars
+ */
+
+:root {
+    --main-bg-color: #ededed;
+    --menu-bg: #333333;
+    --menu-font: #ffffff;
+    --sidebarcolumn-header-bg: #eeeeee;
+    --modal-header-bg: #eeeeee;
+
+    --main-page-padding: 15px;
+    --padding-lg: 15px;
+    --padding-md: 12px;
+    --widget-margin: 15px;
+
+    --border-radius-lg: 6px;
+    --border-radius-md: 4px;
+    --border-radius-sm: 4px;
+    --border-radius-xs: 3px;
+    --border-radius-xxs: 2px;
+}

@@ -1,0 +1,34 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * @package     Skin "High Contrast"
+ * @section     Colors
+ */
+
+:root {
+    --primary-color: #049e35;
+    --primary-color-darker: #037527;
+    --primary-color-rgb: rgba(4, 158, 53, 0.2);
+    --primary-color-calendar: #d9f7e3;
+    --secondary-color: #000000;
+    --black: #000000;
+
+    --background-primary-color: #ffffff;
+    --background-secondary-color: #ffffff;
+    --background-tertiary-color: #f5f5f5;
+    --background-quarternary-color: #e6e6e6;
+
+    --border-color-primary: #000000;
+    --border-color: #000000;
+    --border-input-color: #000000;
+
+    --table-text-color: #000000;
+    --table-th-bg: #333333;
+    --table-td-even-bg: #e6f7ec;
+}
