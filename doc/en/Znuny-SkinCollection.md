@@ -26,7 +26,7 @@ This package adds historical major-version skins and classic extra skins to the 
 - `otrs-4_0` — **OTRS 4.0 (Flat Classic)**: Flat `#333` header with orange accent bar.
 - `otrs-5_0` — **OTRS 5.0 (Flat Modern)**: Refined flat OTRS 5.0 look.
 - `znuny-6_0` — **Znuny 6.0 (Classic LTS)**: Classic Znuny 6.0–6.5 LTS look.
-- `znuny-7_0` — **Znuny 7.0 (First Redesign)**: Warm `#251c17` secondary palette and `#fbfafa` background from Znuny 7.0–7.2.
+- `znuny-7_0` — **Znuny 7.0 (Znuny Redesign)**: Warm `#251c17` secondary palette and `#fbfafa` background from Znuny 7.0–7.2.
 - `znuny-6_0-highcontrast` — **Znuny 6.0 High Contrast**: High-contrast accessibility skin from Znuny 6.x.
 - `znuny-6_0-ivory` — **Znuny 6.0 Ivory**: Teal `#69bfcc` / `#265d66` skin on warm ivory canvas from Znuny 6.x.
 - `znuny-6_0-ivory-slim` — **Znuny 6.0 Ivory Slim**: Compact version of the Ivory skin.

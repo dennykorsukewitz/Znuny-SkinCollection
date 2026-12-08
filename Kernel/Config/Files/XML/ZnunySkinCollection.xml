@@ -66,7 +66,7 @@
         <Value>
             <Hash>
                 <Item Key="InternalName">znuny-7_0</Item>
-                <Item Key="VisibleName" Translatable="1">Znuny 7.0 (First Redesign)</Item>
+                <Item Key="VisibleName" Translatable="1">Znuny 7.0 (Znuny Redesign)</Item>
                 <Item Key="Description" Translatable="1">Znuny 7.0-7.2 first redesign skin adapted for Znuny 7.5.</Item>
                 <Item Key="HomePage">https://github.com/dennykorsukewitz/Znuny-SkinCollection</Item>
             </Hash>

@@ -26,7 +26,7 @@ Dieses Paket erweitert das Agenten-Interface von Znuny 7.5 um historische Major-
 - `otrs-4_0` — **OTRS 4.0 (Flat Classic)**: Flacher `#333`-Header mit oranger Akzentlinie.
 - `otrs-5_0` — **OTRS 5.0 (Flat Modern)**: Verfeinerter Flat-Look aus OTRS 5.0.
 - `znuny-6_0` — **Znuny 6.0 (Classic LTS)**: Klassischer Znuny-6.0–6.5-LTS-Look.
-- `znuny-7_0` — **Znuny 7.0 (First Redesign)**: Warme `#251c17`-Sekundärfarbe und `#fbfafa`-Hintergrund aus Znuny 7.0–7.2.
+- `znuny-7_0` — **Znuny 7.0 (Znuny Redesign)**: Warme `#251c17`-Sekundärfarbe und `#fbfafa`-Hintergrund aus Znuny 7.0–7.2.
 - `znuny-6_0-highcontrast` — **Znuny 6.0 High Contrast**: Kontrastreiches Barrierefreiheits-Skin aus Znuny 6.x.
 - `znuny-6_0-ivory` — **Znuny 6.0 Ivory**: Petrolfarbenes Skin (`#69bfcc` / `#265d66`) auf warmem Ivory-Hintergrund aus Znuny 6.x.
 - `znuny-6_0-ivory-slim` — **Znuny 6.0 Ivory Slim**: Kompakte Variante des Ivory-Skins.
