@@ -13,32 +13,32 @@
         <File Permission="660" Location="doc/de/Znuny-SkinCollection.pdf"/>
         <File Permission="660" Location="doc/en/Znuny-SkinCollection.pdf"/>
         <File Permission="660" Location="Kernel/Config/Files/XML/ZnunySkinCollection.xml"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/highcontrast/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/highcontrast/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/highcontrast/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/ivory/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/ivory/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/ivory/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/ivory-slim/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/ivory-slim/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/ivory-slim/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/slim-classic/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/slim-classic/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2_0/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2_0/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-slim-classic/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-slim-classic/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Vars.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Color.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Vars.css"/>
     </Filelist>

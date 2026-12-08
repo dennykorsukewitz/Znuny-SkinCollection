@@ -21,16 +21,16 @@ This package adds historical major-version skins and classic extra skins to the 
 
 ## Included Agent Skins
 
-- `otrs-2` — **OTRS 2 (Classic Blue)**: Classic OTRS 2 blue palette and sharp corners.
-- `otrs-3` — **OTRS 3 (Classic Gradient)**: Classic dark gradient header and OTRS 3 orange accents.
-- `otrs-4` — **OTRS 4 (Flat Classic)**: Flat `#333` header with orange accent bar.
-- `otrs-5` — **OTRS 5 (Flat Modern)**: Refined flat OTRS 5 look.
-- `znuny-6` — **Znuny 6 (Classic LTS)**: Classic Znuny 6.0–6.5 LTS look.
+- `otrs-2_0` — **OTRS 2 (Classic Blue)**: Classic OTRS 2 blue palette and sharp corners.
+- `otrs-3_0` — **OTRS 3 (Classic Gradient)**: Classic dark gradient header and OTRS 3 orange accents.
+- `otrs-4_0` — **OTRS 4 (Flat Classic)**: Flat `#333` header with orange accent bar.
+- `otrs-5_0` — **OTRS 5 (Flat Modern)**: Refined flat OTRS 5 look.
+- `znuny-6_0` — **Znuny 6.0 (Classic LTS)**: Classic Znuny 6.0–6.5 LTS look.
 - `znuny-7_0` — **Znuny 7.0 (First Redesign)**: Warm `#251c17` secondary palette and `#fbfafa` background from Znuny 7.0–7.2.
-- `highcontrast` — **High Contrast**: High-contrast accessibility skin from Znuny 6.x.
-- `ivory` — **Ivory**: Teal `#69bfcc` / `#265d66` skin on warm ivory canvas from Znuny 6.x.
-- `ivory-slim` — **Ivory Slim**: Compact version of the Ivory skin.
-- `slim-classic` — **Slim (Classic)**: Compact spacing and header layout without conflicting with `Znuny-ExtraSkins`.
+- `znuny-6_0-highcontrast` — **Znuny 6.0 High Contrast**: High-contrast accessibility skin from Znuny 6.x.
+- `znuny-6_0-ivory` — **Znuny 6.0 Ivory**: Teal `#69bfcc` / `#265d66` skin on warm ivory canvas from Znuny 6.x.
+- `znuny-6_0-ivory-slim` — **Znuny 6.0 Ivory Slim**: Compact version of the Ivory skin.
+- `znuny-6_0-slim-classic` — **Znuny 6.0 Slim (Classic)**: Compact spacing and header layout without conflicting with `Znuny-ExtraSkins`.
 
 # Configuration
 
@@ -38,6 +38,6 @@ Every agent can select any installed skin in **User Preferences → Skin**.
 
 To set one of the skins as system-wide default, configure the SysConfig setting:
 
-- `Loader::Agent::DefaultSelectedSkin` (set to the desired `InternalName`, e.g. `znuny-6` or `ivory`)
+- `Loader::Agent::DefaultSelectedSkin` (set to the desired `InternalName`, e.g. `znuny-6_0` or `znuny-6_0-ivory`)
 
 Individual skins can be enabled or disabled via `Loader::Agent::Skin###*` under `Frontend::Base::Loader`.

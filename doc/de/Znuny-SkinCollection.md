@@ -21,16 +21,16 @@ Dieses Paket erweitert das Agenten-Interface von Znuny 7.5 um historische Major-
 
 ## Enthaltene Agent-Skins
 
-- `otrs-2` — **OTRS 2 (Classic Blue)**: Klassische blaue OTRS-2-Farbpalette mit eckigen Kanten.
-- `otrs-3` — **OTRS 3 (Classic Gradient)**: Klassischer dunkler Gradient-Header mit OTRS-3-Orange.
-- `otrs-4` — **OTRS 4 (Flat Classic)**: Flacher `#333`-Header mit oranger Akzentlinie.
-- `otrs-5` — **OTRS 5 (Flat Modern)**: Verfeinerter Flat-Look aus OTRS 5.
-- `znuny-6` — **Znuny 6 (Classic LTS)**: Klassischer Znuny-6.0–6.5-LTS-Look.
+- `otrs-2_0` — **OTRS 2 (Classic Blue)**: Klassische blaue OTRS-2-Farbpalette mit eckigen Kanten.
+- `otrs-3_0` — **OTRS 3 (Classic Gradient)**: Klassischer dunkler Gradient-Header mit OTRS-3-Orange.
+- `otrs-4_0` — **OTRS 4 (Flat Classic)**: Flacher `#333`-Header mit oranger Akzentlinie.
+- `otrs-5_0` — **OTRS 5 (Flat Modern)**: Verfeinerter Flat-Look aus OTRS 5.
+- `znuny-6_0` — **Znuny 6.0 (Classic LTS)**: Klassischer Znuny-6.0–6.5-LTS-Look.
 - `znuny-7_0` — **Znuny 7.0 (First Redesign)**: Warme `#251c17`-Sekundärfarbe und `#fbfafa`-Hintergrund aus Znuny 7.0–7.2.
-- `highcontrast` — **High Contrast**: Kontrastreiches Barrierefreiheits-Skin aus Znuny 6.x.
-- `ivory` — **Ivory**: Petrolfarbenes Skin (`#69bfcc` / `#265d66`) auf warmem Ivory-Hintergrund aus Znuny 6.x.
-- `ivory-slim` — **Ivory Slim**: Kompakte Variante des Ivory-Skins.
-- `slim-classic` — **Slim (Classic)**: Kompaktes Layout ohne Namenskonflikt zu `Znuny-ExtraSkins`.
+- `znuny-6_0-highcontrast` — **Znuny 6.0 High Contrast**: Kontrastreiches Barrierefreiheits-Skin aus Znuny 6.x.
+- `znuny-6_0-ivory` — **Znuny 6.0 Ivory**: Petrolfarbenes Skin (`#69bfcc` / `#265d66`) auf warmem Ivory-Hintergrund aus Znuny 6.x.
+- `znuny-6_0-ivory-slim` — **Znuny 6.0 Ivory Slim**: Kompakte Variante des Ivory-Skins.
+- `znuny-6_0-slim-classic` — **Znuny 6.0 Slim (Classic)**: Kompaktes Layout ohne Namenskonflikt zu `Znuny-ExtraSkins`.
 
 # Konfiguration
 
@@ -38,6 +38,6 @@ Jeder Agent kann das gewünschte Skin unter **Benutzereinstellungen → Skin** a
 
 Um ein Skin systemweit als Standard zu setzen, passen Sie folgende SysConfig-Einstellung an:
 
-- `Loader::Agent::DefaultSelectedSkin` (auf den gewünschten `InternalName` setzen, z. B. `znuny-6` oder `ivory`)
+- `Loader::Agent::DefaultSelectedSkin` (auf den gewünschten `InternalName` setzen, z. B. `znuny-6_0` oder `znuny-6_0-ivory`)
 
 Einzelne Skins lassen sich über `Loader::Agent::Skin###*` unter `Frontend::Base::Loader` aktivieren oder deaktivieren.
