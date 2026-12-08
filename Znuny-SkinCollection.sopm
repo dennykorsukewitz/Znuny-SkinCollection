@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<package version="1.0">
+    <Name>Znuny-SkinCollection</Name>
+    <Version>7.5.0</Version>
+    <Framework>7.5.x</Framework>
+    <Vendor>Denny Korsukéwitz</Vendor>
+    <URL>https://github.com/dennykorsukewitz/Znuny-SkinCollection</URL>
+    <License>GNU AFFERO GENERAL PUBLIC LICENSE Version 5, November 2007</License>
+    <Description Lang="en">Provides skins for all major Znuny versions.</Description>
+    <Description Lang="de">Stellt Skins für alle Znuny-Major-Versionen bereit.</Description>
+    <ChangeLog Version="7.5.0" Date="2026-12-08 12:00:00 +0100">Initial release.</ChangeLog>
+    <Filelist>
+        <File Permission="660" Location="doc/de/Znuny-SkinCollection.pdf"/>
+        <File Permission="660" Location="doc/en/Znuny-SkinCollection.pdf"/>
+    </Filelist>
+</package>
