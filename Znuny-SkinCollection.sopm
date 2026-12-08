@@ -31,6 +31,45 @@
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.TicketDetail.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Widget.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.WidgetMenu.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/GradientSmall.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/ProgressBarIsolator.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/SmallDarkGradient.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/action_hover.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/arrow_outlined_right.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/arrows.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/attachment_sprite.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/contexthelp.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/controlrow.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/controlrow_sprite.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/datepicker_vacation_days.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/dialog_close.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/dnd_placeholder_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/filter_add.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/filter_remove.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/flag_shadow.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/gradient_light.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/handle.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/header_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/icons/calendar.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/icons/reload.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/icons/trash-can.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/icons/undo.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/loader.gif"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/loginlogo_default.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/logout_sprite.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/navigation_sprite.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/overviewcontrol_checkbox.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/overviewcontrol_line.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/stars.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/tab_isolator.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/table_medium_hover.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/table_small_hover_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/thead_isolator.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/thead_sortdown_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/thead_sortup_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/toggle_arrow.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/widget_bg_100.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/img/zoom_active2.png"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Color.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Default.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Dialog.css"/>
@@ -47,6 +86,17 @@
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Tooltip.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Widget.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.WidgetMenu.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/ProgressBarIsolator.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/dnd_placeholder_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/filter_add.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/filter_remove.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/handle.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/icons/certificate-plus.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/icons/certificate.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/loader.gif"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/loginlogo_default.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/overviewcontrol_checkbox.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/img/overviewcontrol_line.png"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Color.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Default.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Dialog.css"/>
@@ -64,6 +114,19 @@
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Tooltip.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Widget.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.WidgetMenu.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/ProgressBarIsolator.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/dnd_placeholder_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/filter_add.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/filter_remove.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/handle.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/icons/certificate-plus.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/icons/certificate.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/inputfield_tree.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/loader.gif"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/loginlogo_default.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/logo-business.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/overviewcontrol_checkbox.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/img/overviewcontrol_line.png"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Default.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.TicketDetail.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Color.css"/>
@@ -89,6 +152,19 @@
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Tooltip.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Widget.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.WidgetMenu.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/ProgressBarIsolator.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/dnd_placeholder_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/filter_add.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/filter_remove.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/handle.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/icons/certificate-plus.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/icons/certificate.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/inputfield_tree.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/loginlogo_default.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/overviewcontrol_checkbox.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/overviewcontrol_line.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/signet_small_bw.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/img/signet_small_bw_closed.png"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Color.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Components.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Default.css"/>
@@ -112,5 +188,13 @@
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Vars.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Widget.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.WidgetMenu.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/dnd_placeholder_bg.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/handle.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/inputfield_tree.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/overviewcontrol_checkbox.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/overviewcontrol_line.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/signet_small_bw.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/signet_small_bw_closed.png"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/img/znuny-logo-black.svg"/>
     </Filelist>
 </package>

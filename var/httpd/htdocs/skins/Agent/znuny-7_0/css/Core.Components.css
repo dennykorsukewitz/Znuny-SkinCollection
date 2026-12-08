@@ -409,7 +409,6 @@ handheld {
         color: var(--alert-error-icon-color);
     }
     .Pagination a span {
-        background: url(../img/arrows.png) no-repeat;
     }
     .Pagination input {
         font-family: inherit;

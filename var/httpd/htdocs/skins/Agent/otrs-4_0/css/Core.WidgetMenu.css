@@ -82,7 +82,6 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
         font-weight: bold;
     }
     .Pagination a span {
-        background: url(../img/arrows.png) no-repeat;
     }
     .Pagination input {
         font-family: inherit;
