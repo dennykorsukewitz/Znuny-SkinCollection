@@ -1,0 +1,46 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.OverviewSmall.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #OverviewBody.Overview.TicketList {
+        background-color: var(--main-bg-color);
+    }
+    @media only screen and (max-width: 1024px) {
+        #OverviewBody.Overview.TicketList {
+            border-radius: 0 0 var(--border-radius-sm) var(--border-radius-sm);
+            border: 0;
+        }
+        #OverviewBody.Overview.TicketList > table {
+            border: var(--border-width) var(--border-solid) var(--border-color);
+            border-radius: 0 0 var(--border-radius-sm) var(--border-radius-sm);
+            border-top: 0;
+        }
+    }
+    #OverviewBody.Overview.TicketList form {
+        border: var(--border-width) var(--border-solid) var(--table-tr-border-bottom);
+        border-top: 0;
+        border-bottom-left-radius: var(--border-radius-sm);
+        border-bottom-right-radius: var(--border-radius-sm);
+    }
+    #OverviewBody.Overview.TicketList table.TableSmall.NoCellspacing {
+        border-radius: 0 0 var(--border-radius-sm) var(--border-radius-sm);
+    }
+    @media only screen and (max-width: 1024px) {
+        #OverviewBody.Overview.TicketList table {
+            border: 0;
+        }
+    }
+    .Overview thead tr {
+        background: #eaeaea;
+    }
+}

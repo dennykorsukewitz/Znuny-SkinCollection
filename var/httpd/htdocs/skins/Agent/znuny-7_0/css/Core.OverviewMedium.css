@@ -1,0 +1,46 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.OverviewMedium.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .OverviewMedium li ul.InlineActions li {
+        border: none;
+    }
+    .OverviewMedium li ul.InlineActions li a {
+        color: #fff;
+    }
+    .OverviewMedium li ul.InlineActions li:nth-child(even) {
+        background-color: transparent;
+    }
+    .OverviewMedium li:nth-child(even) div.Content {
+        border-left-color: #F5F5F5;
+    }
+    .OverviewMedium li:hover div.Content {
+        border-left-color: var(--primary-color) !important;
+    }
+    .OverviewMedium li:nth-child(even) {
+        background-color: #F5F5F5;
+    }
+    .OverviewMedium table {
+        font-weight: var(--medium);
+    }
+    .OverviewMedium table tr {
+        border-left: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .OverviewMedium table tr:first-child {
+        border-left: none;
+    }
+    .Overview table label {
+        color: var(--gray-dark);
+        font-weight: var(--semi-bold);
+    }
+}

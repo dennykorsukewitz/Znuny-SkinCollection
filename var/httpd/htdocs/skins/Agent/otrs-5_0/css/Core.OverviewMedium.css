@@ -1,0 +1,59 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-5_0_42, skin "otrs-5_0", file "Core.OverviewMedium.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .OverviewMedium li ul.InlineActions li {
+        border: none;
+    }
+    .OverviewMedium li ul.InlineActions li a {
+        color: #fff;
+    }
+    .OverviewMedium li ul.InlineActions li:nth-child(even) {
+        background-color: transparent;
+    }
+    .OverviewMedium li div.Content {
+        border-left: 5px solid #fff;
+    }
+    .OverviewMedium li:nth-child(even) div.Content {
+        border-left-color: #F5F5F5;
+    }
+    .OverviewMedium li:hover div.Content {
+        border-left-color: #F6A72B !important;
+    }
+    .OverviewMedium li:nth-child(even) {
+        background-color: #F5F5F5;
+    }
+    .OverviewMedium div.Flag {
+        border: 1px solid #bbb;
+    }
+    .OverviewMedium h2 {
+        font-weight: bold;
+    }
+    .OverviewMedium h2 a {
+        color: #000;
+    }
+    .OverviewMedium table.Infos td {
+        border-left: none;
+        border-right: 1px dotted #CCC;
+    }
+    .OverviewMedium table.Infos td:first-child {
+        border-left: none;
+    }
+    .OverviewMedium table.Infos td label {
+        color: #888;
+        font-weight: bold;
+    }
+    .OverviewMedium div.DynamicFieldSeparator {
+        border-bottom: 1px dotted #CCCCCC;
+    }
+}

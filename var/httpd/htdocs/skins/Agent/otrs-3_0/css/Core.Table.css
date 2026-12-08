@@ -1,0 +1,138 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-3_0_22, skin "otrs-3_0", file "Core.Table.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .TableSmall tbody tr:hover td {
+        background: url(../img/table_small_hover_bg.png) repeat-x center;
+        background: -moz-linear-gradient(center top, #FFE7BD, #FBBA49 20%, #F6AD3E 51%, #F3960D 51%, #E98207 95%, #E07006);
+        background: -webkit-gradient(linear, left top, left bottom, from(#FFE7BD), to(#E07006), color-stop(20%, #FBBA49), color-stop(51%, #F6AD3E), color-stop(51%, #F3960D), color-stop(95%, #E98207));
+        box-shadow: 0 1px 0 rgba(0,0,0,0.3);
+    }
+    .TableSmall tbody tr:active td.Clickable {
+        background: url(../img/table_small_hover_bg.png) repeat-x center;
+        background: -moz-linear-gradient(center top, #FFE4B5, #FAA91C 20%, #EB8C0B 95%, #E37B09);
+        background: -webkit-gradient(linear, left top, left bottom, from(#FFE4B5), to(#E37B09), color-stop(20%, #FBB93D), color-stop(51%, #F6AB2D), color-stop(51%, #F49F13), color-stop(95%, #EB8C0B));
+        box-shadow: 0 1px 0 rgba(0,0,0,0.3);
+    }
+    tbody tr.UnreadArticles td {
+        font-weight: bold !important;
+    }
+    .DataTable tr:hover, .TableSmall tr:hover {
+        color: #000;
+    }
+    .DataTable {
+        background-color: #FDFDFD;
+        border: 1px solid #C9C9C9;
+        border-top-color: #C0C0C0;
+        box-shadow: 0 1px 0 #FFF;
+    }
+    .DataTable thead {
+        background: #EEE url("../img/SmallDarkGradient.png") repeat-x;
+    }
+    .DataTable thead th {
+        color: #4B4B4B;
+        background: none;
+        border-top: 1px solid #FFF;
+        border-bottom: 1px solid #BBB;
+        border-right: 1px solid #CCC;
+    }
+    .RTL .DataTable thead th {
+        border-left: 1px solid #CCC;
+        border-right: none;
+    }
+    .DataTable thead .SortAscending a, .DataTable thead .SortDescending a {
+        color: #2A2A2A;
+    }
+    .DataTable thead .SortAscending a {
+        background: url(../img/thead_sortup_bg.png) no-repeat center right;
+    }
+    .DataTable thead .SortDescending a {
+        background: url(../img/thead_sortdown_bg.png) no-repeat center right;
+    }
+    .DataTable tbody td {
+        border-right: 1px dotted #CCC;
+    }
+    .DataTable tbody td:last-child {
+        border-right: none;
+    }
+    .RTL .DataTable tbody td:last-child {
+        border-left: none;
+    }
+    .DataTable tr:first td {
+        border-top: 1px solid #EEE;
+    }
+    .DataTable tr td.Highlight {
+        background-color: #EEE;
+    }
+    .DataTable tr:nth-child(even) td.Highlight {
+        background-color: #E5E5E5;
+    }
+    .DataTable tr:hover td a {
+        color: #000;
+    }
+    .Sortable.DataTable .SortAscending, .Sortable.DataTable .SortDescending {
+        border-top-color: #DDD;
+        border-right-color: #AAA;
+        border-bottom-color: #999;
+    }
+    .TableSmall {
+        color: #303030;
+        border: none;
+        background: #FFF;
+    }
+    .TableSmall thead {
+        border-bottom: none;
+    }
+    .TableSmall thead th {
+        background: url("../img/thead_isolator.png") no-repeat right bottom;
+    }
+    .RTL .TableSmall thead th {
+        background-position: left bottom;
+    }
+    .TableSmall thead a, .TableSmall thead span {
+        color: #4A4A4A;
+    }
+    .TableSmall thead span {
+        color: #000;
+    }
+    .TableSmall thead a span.Flag {
+        background-color: #999;
+    }
+    .TableSmall td {
+        background-color: #FDFDFD;
+        border-right: 1px dotted #CCC;
+    }
+    .RTL .TableSmall td {
+        border-right: none;
+        border-left: 1px dotted #CCC;
+    }
+    .TableSmall td a {
+        color: #303030;
+    }
+    .TableSmall tr:hover td a, .TableSmall tr.Active td a {
+        color: #000;
+    }
+    .TableSmall tbody td a.Attachment {
+        background: url(../img/attachment_sprite.png) no-repeat top center;
+    }
+    .TableContextSettings a {
+        background: url(../img/contextsettings.png) no-repeat 5px 4px;
+    }
+    .Handle {
+        border-top: 1px solid #C6C5C4;
+        background-color: #FFF;
+    }
+    .Handle a {
+        background: transparent url(../img/handle.png) no-repeat;
+    }
+}

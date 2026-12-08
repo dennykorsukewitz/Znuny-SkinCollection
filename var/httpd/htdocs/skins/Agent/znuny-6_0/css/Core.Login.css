@@ -1,0 +1,43 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-6_0_48, skin "znuny-6_0", file "Core.Login.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .LoginScreen .SuccessBox {
+        background-color: #6AC0CF;
+    }
+    #LostPassword, #BackToLogin {
+        color: #999;
+    }
+    .LoginScreen #Footer {
+        border: 0px;
+        text-shadow: 1px 1px 1px #fff;
+    }
+    #Footer a {
+        color: #999;
+    }
+    #Footer a span {
+        background: url(../img/signet_small_bw.png);
+        background-size: cover;
+    }
+    #Footer a:hover {
+        color: #555;
+    }
+    #Footer a:hover span {
+        background: url(../img/signet_small_bw_closed.png);
+        background-size: cover;
+    }
+    #LoginLogo {
+        background: transparent url(../img/loginlogo_default.png) center no-repeat;
+        background-size: contain;
+    }
+}

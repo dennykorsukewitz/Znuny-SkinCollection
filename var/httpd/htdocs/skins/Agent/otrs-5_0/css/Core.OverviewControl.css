@@ -1,0 +1,39 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-5_0_42, skin "otrs-5_0", file "Core.OverviewControl.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .OverviewControl {
+        background-color: #FFF;
+    }
+    .OverviewZoom a {
+        background: #ccc;
+        color: #333;
+    }
+    .OverviewZoom a:hover {
+        border-bottom: 0px !important;
+        background: #BBBBBB;
+        color: #333;
+    }
+    .OverviewHeaderMediumLarge div.IconContainer {
+        background: transparent url(../img/overviewcontrol_line.png) no-repeat bottom right;
+    }
+    .RTL .OverviewHeaderMediumLarge div.IconContainer {
+        background-position: bottom left;
+    }
+    .OverviewHeaderMediumLarge div.IconContainer span.Checkbox {
+        background: transparent url(../img/overviewcontrol_checkbox.png) no-repeat center;
+    }
+    .OverviewHeaderMediumLarge div.IconContainer span.Flag {
+        background-color: #999;
+    }
+}

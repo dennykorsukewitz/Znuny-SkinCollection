@@ -7,81 +7,146 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 */
 
 /**
- * @package     Skin "OTRS 4.0 (Flat Classic)"
- * @section     Header, Widgets, Tables & Controls
+ * Generated from Znuny release rel-4_0_34, skin "otrs-4_0", file "Core.Default.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
  */
 
-@media screen, projection, tv, handheld {
-
+@media screen,projection,tv,handheld {
     body {
         font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
-        font-size: 13px;
     }
-
-    #Header {
-        background: #333333;
-        color: #ffffff;
-        padding: 14px var(--padding-lg) !important;
-        border-bottom: 3px solid #f3960d;
+    a {
+        color: #F92;
     }
-
-    #Navigation > li > a:after {
-        bottom: -14px;
-        background: #f3960d;
+    a:hover, a:focus {
+        color: #F72;
     }
-
-    #Navigation > .Active > ul,
-    .UserAvatar_submenu,
-    .dropdown-menu {
-        background: #333333;
-        color: #ffffff;
-        border: 1px solid #555555;
-        border-radius: 2px;
-        box-shadow: none;
+    h1 {
+        font-weight: bold;
     }
-
-    #Navigation > .Active > ul > li:hover > a,
-    .dropdown-item:hover {
-        background: #555555;
-        color: #ffffff;
+    h2 {
+        color: #474747;
     }
-
-    .WidgetSimple {
-        border: 1px solid #d4d4d4;
-        border-radius: 3px;
-        box-shadow: none;
+    h3 {
+        color: #333;
     }
-
-    .WidgetSimple > .Header,
-    .WidgetSimple.Collapsed.AnimationRunning > .Header {
-        background: #f0f0f0;
-        border-bottom: 1px solid #d4d4d4;
-        border-radius: 2px 2px 0 0;
+    h4 {
+        color: #333;
+        font-weight: bold;
     }
-
-    .DataTable thead th,
-    .TableSmall thead th {
-        background: #ebebeb;
-        border-bottom: 2px solid #d4d4d4;
-        padding: 8px 10px;
+    h5 {
+        color: #333;
     }
-
-    .DataTable tbody td,
-    .TableSmall tbody td {
-        padding: 8px 10px;
+    code {
+        font-family: monospace;
     }
-
-    .CallForAction,
-    .btn-main,
-    .btn-primary,
-    input[type="text"],
-    input[type="number"],
-    input[type="password"],
-    input[type="email"],
-    textarea,
-    select {
-        border-radius: 3px;
-        box-shadow: none;
+    strong {
+        font-weight: bold;
     }
-
+    dt {
+        font-weight: bold;
+    }
+    .Notice {
+        color: #333;
+    }
+    .Confirmation {
+        color: #069d07;
+    }
+    .AsteriskExplanation {
+        color: #999;
+    }
+    #LoginLogo {
+        background: transparent url(../img/loginlogo_default.png) center no-repeat;
+    }
+    .MessageBox {
+        background: #F7AE40;
+    }
+    .MessageBox p, .MessageBox a {
+        color: #442A0B;
+    }
+    .MessageBox.Error {
+        background: #F25C5C;
+    }
+    .Flag span {
+        background-color: #cdcdcd;
+    }
+    .Flag span.Escalated {
+        background-color: #ff505e;
+    }
+    .Flag span.New {
+        background-color: #8bef4d;
+    }
+    .Flag span.Warning {
+        background-color: #ffdd50;
+    }
+    span.UnreadArticles, div.UnreadArticles {
+        font-weight: normal;
+    }
+    span.UnreadArticles i, div.UnreadArticles i {
+        color: #ddd;
+    }
+    span.UnreadArticles i:first-child, div.UnreadArticles i:first-child {
+        color: #777 !important;
+    }
+    span.UnreadArticles.Remarkable i, div.UnreadArticles.Remarkable i {
+        color: #F2BD0E;
+    }
+    span.UnreadArticles.Ordinary, div.UnreadArticles.Ordinary {
+        color: #ddd;
+    }
+    tbody tr:hover span.UnreadArticles i {
+        color: #fff;
+    }
+    span.ImportantArticles {
+        color: #C10505;
+    }
+    span.ImportantArticles i {
+        color: #C10505;
+    }
+    #ChartTooltip {
+        background: #000;
+        color: #FFF;
+        border-radius: 8px;
+    }
+    .DatepickerIcon {
+        color: #333;
+    }
+    td.Highlight a.ui-state-default {
+        border: 1px solid #fad42e;
+        background: #ffe45c !important;
+        background: -moz-linear-gradient(top,  #fff0a5 0%, #ffe45c 100%) !important;
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#fff0a5), color-stop(100%,#ffe45c)) !important;
+        background: -webkit-linear-gradient(top,  #fff0a5 0%,#ffe45c 100%) !important;
+        background: -o-linear-gradient(top,  #fff0a5 0%,#ffe45c 100%) !important;
+        background: -ms-linear-gradient(top,  #fff0a5 0%,#ffe45c 100%) !important;
+        background: linear-gradient(to bottom,  #fff0a5 0%,#ffe45c 100%) !important;
+    }
+    .ArticleBody {
+        font-family: monospace,fixed;
+        background: #fff;
+        border: 1px solid #eee;
+    }
+    .ui-menu-item {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    .ui-menu .ui-menu-item a {
+        border: 1px solid #fff;
+    }
+    .ui-corner-all {
+        border-radius: 0px !important;
+    }
+    .ui-widget-header {
+        background: #eee !important;
+        border: 0px !important;
+        font-weight: normal !important;
+    }
+    .ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default {
+        background: #f2f2f2 !important;
+    }
+    .ui-state-hover, .ui-widget-content .ui-state-hover, .ui-widget-header .ui-state-hover, .ui-state-focus, .ui-widget-content .ui-state-focus, .ui-widget-header .ui-state-focus {
+        background: #ddd !important;
+    }
+    .nvtooltip {
+        border: 0px !important;
+    }
 }

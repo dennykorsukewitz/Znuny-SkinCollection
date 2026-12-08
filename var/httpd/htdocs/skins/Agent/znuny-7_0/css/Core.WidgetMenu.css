@@ -1,0 +1,188 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.WidgetMenu.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .ControlRow {
+        background-color: var(--white);
+        border-radius: var(--border-radius-sm) var(--border-radius-sm) 0 0;
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .ControlRow a.Active {
+        color: #fff;
+    }
+    .WidgetSimple > .ControlRow {
+        border-top: 0;
+        border-left: 0;
+        border-right: 0;
+        background-color: var(--table-th-bg);
+    }
+    .ControlRow li.Active, .ControlRow li.Active:hover, .ControlRow li.Active:active {
+        background: none;
+        font-weight: var(--bold);
+    }
+    .ControlRow li.Active::after {
+        background-color: var(--black);
+    }
+    .ControlRow .Tabs a, .WidgetSimple.Tabs a {
+        color: var(--main-font-color);
+    }
+    .ControlRow .Tabs a:hover, .WidgetSimple.Tabs > .Header > a:hover {
+        background-color: var(--gray-light-semi);
+        border-radius: var(--border-radius-xxs);
+    }
+    .ControlRow li.Active > a, .ControlRow li.Active:hover > a, .ControlRow li.Active:active > a {
+        color: var(--black);
+    }
+    ul.ContextFunctions a {
+        color: var(--gray-dark);
+    }
+    ul.ContextFunctions li.ContextHelp a span, ul.ContextFunctions li.ContextSettings a span {
+        border-radius: var(--border-radius-md);
+        color: var(--gray-dark);
+    }
+    ul.ContextFunctions li:last-child:hover > a {
+        background-position: 50px 50px;
+    }
+    .ControlRow h2 {
+        font-weight: var(--bold);
+        color: var(--black);
+    }
+    .AdditionalInformation.ControlRow {
+        background: none;
+        border: 0;
+    }
+    .ActionRow {
+        background: white;
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        background: none;
+        border: 0;
+    }
+    .Actions li {
+        color: var(--table-text-color);
+        font-weight: var(--semi-bold);
+    }
+    .ItemActions .Actions li {
+        color: inherit;
+        font-weight: inherit;
+    }
+    .Actions li:after {
+        background-color: var(--gray-dark-semi);
+    }
+    .RTL .Actions li:first-child {
+        background: none;
+    }
+    .Actions li a, .Actions li span {
+        color: var(--black);
+        border-bottom: var(--border-width) var(--border-solid) var(--border);
+        color: var(--gray-darker);
+        border-radius: var(--border-radius-xs);
+    }
+    .Actions li:hover > a, .Actions li:hover > span {
+        background: var(--gray-light);
+    }
+    .ActionRow > .Actions li > a, .ActionRow > .Actions li > span {
+        border-radius: var(--border-radius-xxs);
+    }
+    .ActionRow > .Actions li:hover > a, .ActionRow > .Actions li:hover > span {
+        background: var(--gray-light);
+    }
+    .ItemActions .Actions li a, .ItemActions .Actions li label, .OverviewControl .Actions li a {
+        color: var(--table-text-color);
+        font-weight: var(--normal);
+    }
+    .ItemActions .Actions li a:hover, .ItemActions .Actions li label:hover, .OverviewControl .Actions li a:hover {
+        background: inherit;
+    }
+    #ticketDetails .Actions > li > form .InputField_Search {
+        background-color: var(--white);
+    }
+    .Actions li.NoHover:hover a {
+        background: none;
+    }
+    .Actions li input#SelectAllTickets:hover {
+        border-color: var(--success-color);
+    }
+    .RTL .Actions li:first-child a {
+        background-image: none;
+    }
+    @media only screen and (max-width: 1024px) {
+        #ticketDetails .Actions-overlay .Actions-wrapper {
+            background-color: var(--white);
+        }
+        #ticketDetails .Actions-overlay .Actions-wrapper .Actions-top {
+            border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+        }
+        #ticketDetails .Actions-overlay .Actions-bottom::before {
+            background: rgb(255,255,255);
+            background: -moz-linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(2,0,36,0) 100%);
+            background: -webkit-linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(2,0,36,0) 100%);
+            background: linear-gradient(0deg, rgba(255,255,255,1) 0%, rgba(2,0,36,0) 100%);
+        }
+        #ticketDetails .Actions-overlay .Actions-wrapper .Actions-bottom::after {
+            border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+        }
+        #ticketDetails .Actions-overlay .Actions-wrapper .Actions-bottom .btn-collapse {
+            color: var(--black);
+        }
+        #ticketDetails .Actions-overlay .Actions-wrapper .Actions-bottom .btn-collapse {
+            color: var(--black);
+        }
+        .has-options-overlay-opened #ticketDetails .active .Actions-overlay .Actions-close {
+            background: rgba(22, 22, 22, 0.7);
+        }
+    }
+    .SidebarColumn .DashboardActions .Tab.Actions li:after {
+        color: var(--gray-dark-semi);
+    }
+    .SidebarColumn .Tab.Actions li a {
+        font-weight: var(--semi-bold);
+        color: var(--gray-dark-semi);
+    }
+    .SidebarColumn .Tab.Actions li.Selected a {
+        color: var(--black);
+        font-weight: bold;
+    }
+    .LightRow {
+        background: var(--main-bg-color);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-bottom: 0;
+        border-top-left-radius: var(--border-radius-sm);
+        border-top-right-radius: var(--border-radius-sm);
+    }
+    .BottomRow {
+        background: (--white);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-bottom-left-radius: var(--border-radius-sm);
+        border-bottom-right-radius: var(--border-radius-sm);
+        color: var(--black);
+    }
+    .LightRow.Header {
+        background: #ddd;
+        border-top-left-radius: 2px;
+        border-top-right-radius: 2px;
+        box-shadow: inset 0 -1px 0 #FFF;
+    }
+    .Collapsed .LightRow.Header {
+        border-bottom-color: #C6C5C4;
+        border-radius: 2px;
+    }
+    .LightRow.Bottom {
+        border: 0;
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .Filter .Concat {
+        font-weight: bold;
+    }
+}

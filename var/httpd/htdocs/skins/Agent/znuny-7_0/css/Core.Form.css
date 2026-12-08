@@ -1,0 +1,371 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Form.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    input[type=text], input[type=number], input[type=password], input[type=email], textarea, select[multiple=multiple] {
+        border: var(--border-width) var(--border-solid) var(--border-input-color);
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        background: var(--white);
+        box-shadow: none;
+        color: var(--black);
+        border-radius: var(--border-radius-sm);
+    }
+    input[type=text]:focus, input[type=number]:focus, input[type=password]:focus, input[type=email]:focus, textarea:focus {
+        outline: 0;
+        box-shadow: none;
+        border-color: var(--black);
+    }
+    input[readonly] {
+        background: var(--disabled-input);
+        color: var(--disabled-text);
+    }
+    input#ConfigFile {
+        border-radius: var(--border-radius-sm);
+    }
+    ::-webkit-input-placeholder {
+        color: var(--gray-dark-semi);
+    }
+    :-moz-placeholder {
+        color: var(--gray-dark-semi);
+    }
+    ::-moz-placeholder {
+        color: var(--gray-dark-semi);
+    }
+    :-ms-input-placeholder {
+        color: var(--gray-dark-semi);
+    }
+    ::-ms-input-placeholder {
+        color: var(--gray-dark-semi);
+    }
+    :focus::-webkit-input-placeholder {
+        color: var(--gray-medium);
+    }
+    :focus:-moz-placeholder {
+        color: var(--gray-medium);
+    }
+    :focus::-moz-placeholder {
+        color: var(--gray-medium);
+    }
+    :focus:-ms-input-placeholder {
+        color: var(--gray-medium);
+    }
+    :focus::-ms-input-placeholder {
+        color: var(--gray-medium);
+    }
+    textarea {
+        font-family: monospace,fixed;
+    }
+    div.InputField_InputContainer input[type=text][readonly], div.InputField_InputContainer input[type=number][readonly], div.InputField_InputContainer input[type=password][readonly], div.InputField_InputContainer input[type=email][readonly], div.InputField_InputContainer textarea[readonly] {
+        background-color: var(--disabled-input-color);
+    }
+    input[type=text][readonly].CustomerTicketText {
+        background: var(--main-bg-color);
+        border-color: var(--border-color);
+    }
+    .btn-main {
+        border: none;
+        border-radius: var(--border-radius-sm);
+        font-weight: var(--semi-bold);
+    }
+    .btn-main:focus {
+        color: var(--white);
+    }
+    .btn-primary, .btn-primary:focus {
+        color: var(--btn-primary-text);
+        background: var(--primary-color);
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+    }
+    .btn-primary:hover, .btn-primary-ghost:hover, .btn-primary-ghost:focus:hover {
+        color: var(--btn-primary-text-hover);
+        background: var(--primary-color-darker);
+        border: var(--border-width) var(--border-solid) var(--primary-color-darker);
+    }
+    .btn-primary-ghost, .btn-primary-ghost:focus {
+        background: var(--btn-ghost-background);
+        color: var(--btn-dropdown-color);
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+    }
+    .btn-warning, .btn-warning:focus {
+        color: var(--btn-primary-text);
+        background: var(--warning-color);
+        border: var(--border-width) var(--border-solid) var(--warning-color);
+    }
+    .btn-warning:hover, .btn-warning:focus:hover {
+        color: var(--btn-primary-text-hover);
+        background: var(--warning-color-darker);
+        border: var(--border-width) var(--border-solid) var(--warning-color-darker);
+    }
+    .btn-warning-ghost, .btn-warning-ghost:focus {
+        color: var(--btn-primary-text);
+        border: var(--border-width) var(--border-solid) var(--warning-color);
+    }
+    .btn-warning-ghost:hover, .btn-warning-ghost:focus:hover {
+        color: var(--btn-primary-text-hover);
+        background: var(--warning-color-darker);
+        border: var(--border-width) var(--border-solid) var(--warning-color-darker);
+    }
+    .btn-cancel-ghost, .btn-cancel-ghost:focus {
+        color: var(--btn-cancel-ghost-text);
+        background: transparent;
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .CancelClosePopup.btn-cancel-ghost, .UndoClosePopup.btn-cancel-ghost, .ClosePopup.btn-cancel-ghost, .GoBack.btn-cancel-ghost {
+        background: transparent;
+    }
+    .btn-cancel-ghost:hover {
+        color: var(--btn-cancel-ghost-text);
+        background: var(--btn-cancel-ghost-bg-hover);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .btn-reset-ghost, .btn-reset-ghost:focus {
+        color: var(--btn-cancel-ghost-text);
+        background: var(--btn-cancel-ghost-bg);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .CancelClosePopup.btn-reset-ghost, .UndoClosePopup.btn-reset-ghost, .ClosePopup.btn-reset-ghost, .GoBack.btn-reset-ghost {
+        background: transparent;
+    }
+    .btn-reset-ghost:hover {
+        color: var(--btn-cancel-ghost-text);
+        background: var(--btn-cancel-ghost-bg-hover);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    button.Primary span {
+        text-shadow: none;
+        border: none;
+    }
+    button.btn-ghost-sm, button.btn-ghost-sm:focus {
+        font-weight: var(--semi-bold);
+        background: transparent;
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+        border-radius: var(--border-radius-sm);
+        color: var(--primary-color);
+    }
+    button.btn-ghost-sm:hover {
+        background: var(--primary-color-darker);
+        border: var(--border-width) var(--border-solid) var(--primary-color-darker);
+    }
+    button.btn-ghost-sm span {
+        color: var(--primary-color);
+    }
+    button.btn-ghost-sm:hover span {
+        color: var(--white);
+    }
+    .ticket-form-options a {
+        border: none;
+        border-radius: var(--border-radius-sm);
+    }
+    .btn-secondary-ghost, .Field > a.btn-secondary-ghost, a.btn-secondary-ghost {
+        font-weight: var(--semi-bold);
+        background: transparent;
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+        color: var(--gray-dark);
+    }
+    .btn-secondary-ghost:hover, .Field > a.btn-secondary-ghost:hover, a.btn-secondary-ghost:hover {
+        background: var(--border-color);
+    }
+    .SidebarFirst .SidebarColumn .CallForAction.Fullsize, .SidebarLast .SidebarColumn .CallForAction.Fullsize, .SidebarFirst .SidebarColumn .CallForAction, .SidebarLast .SidebarColumn .CallForAction {
+        font-weight: var(--semi-bold);
+        background: transparent;
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+        border-radius: var(--border-radius-sm);
+        color: var(--main-font-color);
+    }
+    .SidebarFirst .SidebarColumn .CallForAction:hover, .SidebarLast .SidebarColumn .CallForAction:hover {
+        background: var(--primary-color);
+        color: var(--white);
+    }
+    .SidebarFirst .SidebarColumn .CallForAction span, .SidebarLast .SidebarColumn .CallForAction span {
+        color: var(--main-font-color);
+    }
+    .SidebarFirst .SidebarColumn .CallForAction:hover span, .SidebarLast .SidebarColumn .CallForAction:hover span {
+        color: var(--white);
+    }
+    a.CertificateRelationAdd, button.CertificateRelationAdd, a.CertificateRead, button.Add, a.Add, button.Remove, a.Remove, button.TrashCan, a.TrashCan, a.Pencil, button.Reset, a.Reset {
+        border: 0;
+        background: unset;
+    }
+    .GetAllAJAX {
+        color: var(--gray-dark-semi);
+    }
+    .GenericAgentClearSelect {
+        color: #333;
+    }
+    .ShowTreeSelection {
+        color: #333;
+    }
+    .ShowTreeSelection:focus {
+        color: #f92;
+    }
+    #TreeContainer #TreeSearch span {
+        color: #AAAAAA;
+        font-weight: bold;
+    }
+    .DialogTreeSearch span {
+        color: #AAAAAA;
+        font-weight: bold;
+    }
+    .JSTreeField {
+        background-color: #FFFFFF;
+        border: 1px solid #ccc;
+        box-shadow: inset 0px 0px 6px #ccc;
+    }
+    .JSTreeField .Disabled > a {
+        color: #aaa;
+    }
+    .JSTreeField .jstree-search {
+        color: #E07006;
+    }
+    .JSTreeField .jstree-search.jstree-clicked {
+        color: #000;
+    }
+    .JSTreeField .jstree-clicked {
+        background: #f3960d;
+        background: -moz-linear-gradient(top,  #ffe7bd 0%, #fbba49 20%, #f6ad3e 51%, #f3960d 51%, #e98207 95%, #e07006 100%);
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffe7bd), color-stop(20%,#fbba49), color-stop(51%,#f6ad3e), color-stop(51%,#f3960d), color-stop(95%,#e98207), color-stop(100%,#e07006));
+        background: -webkit-linear-gradient(top,  #ffe7bd 0%,#fbba49 20%,#f6ad3e 51%,#f3960d 51%,#e98207 95%,#e07006 100%);
+        background: -o-linear-gradient(top,  #ffe7bd 0%,#fbba49 20%,#f6ad3e 51%,#f3960d 51%,#e98207 95%,#e07006 100%);
+        background: -ms-linear-gradient(top,  #ffe7bd 0%,#fbba49 20%,#f6ad3e 51%,#f3960d 51%,#e98207 95%,#e07006 100%);
+        background: linear-gradient(to bottom,  #ffe7bd 0%,#fbba49 20%,#f6ad3e 51%,#f3960d 51%,#e98207 95%,#e07006 100%);
+        border-color: #f3960d;
+    }
+    .JSTreeField .jstree-hovered {
+        background-color: #eee;
+        border-color: #ddd;
+    }
+    .JSTreeField a:focus {
+        background-color: #eee;
+        border-color: #ddd;
+    }
+    form fieldset {
+        border: none;
+    }
+    .RealPopup .LayoutPopup.AgentTicketCustomer form fieldset > .card-item, .RealPopup .LayoutPopup.ticketMerge .TableLike > .card-item, .RealPopup .LayoutPopup.manageLinks .TableLike > .card-item {
+        background: 0;
+        border: 0;
+    }
+    @media only screen and (max-width: 1024px) {
+        .LayoutPopup.AgentTicketCustomer form .card-item::after {
+            background: transparent;
+        }
+    }
+    .card div.Field, .card-item div.Field {
+        background: transparent;
+        border-radius: var(--border-radius-sm);
+    }
+    .card div.Field.card, .card-item div.Field.card {
+        background: var(--white);
+    }
+    .ticket-form-options > div.Field {
+        background: transparent;
+    }
+    .Row_DynamicField_DynamicFieldDate div.Field, .Row_DynamicField_DynamicFieldDateTime div.Field {
+        background: unset;
+    }
+    fieldset > legend > span {
+        font-weight: var(--semi-bold);
+    }
+    .WidgetSimple .Content > p:not(.ErrorBox):not(.SuccessBox):not(.Notice) {
+        color: var(--table-text-color);
+    }
+    .FieldExplanation, .WidgetSimple .Content p.FieldExplanation {
+        color: var(--gray-medium);
+        background: transparent;
+    }
+    .CustomerContainer, .CcCustomerContainer, .BccCustomerContainer {
+        background-color: transparent;
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        box-shadow: none;
+        border-radius: var(--border-radius-sm);
+        background: var(--main-bg-color);
+    }
+    .CustomerContainer span.BoxLabel, .CcCustomerContainer span.BoxLabel, .BccCustomerContainer span.BoxLabel {
+        background: transparent;
+        color: var(--black);
+        font-weight: var(--medium);
+    }
+    .CustomerContainer .CustomerTicketText {
+        background: var(--main-bg-color);
+    }
+    .CustomerContainer .CustomerTicketText.MainCustomer {
+        background-color: #F7ECC3;
+        border: var(--border-width) var(--border-solid) #E8CC8B;
+    }
+    .CustomerContainer .BoxLabel, .CcCustomerContainer .BoxLabel, .BccCustomerContainer .BoxLabel {
+        background-color: var(--border-color);
+        text-shadow: none;
+        color: var(--black);
+        border-radius: var(--border-radius-sm) 0 0 var(--border-radius-sm);
+    }
+    form label.Mandatory, fieldset.TableLike > label.Mandatory, fieldset.TableLike> .Row > label.Mandatory {
+        color: var(--black);
+    }
+    form label.Mandatory span.Marker {
+        font-weight: bold;
+    }
+    form label.LabelError {
+        color: #ff505e !important;
+    }
+    .SidebarColumn .FieldExplanation.Error {
+        border: 1px solid #F03432;
+        color: #F03432;
+    }
+    form label[for], form label, .TableLike label {
+        font-weight: var(--medium);
+        color: var(--gray-dark-semi);
+    }
+    form label[for].Mandatory, form label.Mandatory {
+        color: var(--black);
+    }
+    form input.Error, form textarea.Error, form input.Error:focus, form textarea.Error:focus {
+        border-color: var(--error-color);
+    }
+    div.TooltipErrorMessage, .ParentWidget .WidgetSimple > .Content .TableLike > div.TooltipErrorMessage {
+        color: var(--error-color);
+    }
+    .WidgetSimple .TooltipErrorMessage p {
+        color: var(--error-color);
+    }
+    #ACLForm fieldset.TableLike > label {
+        text-shadow: none;
+    }
+    .composeAnswer .Footer .CallForAction:first-child {
+        background-color: transparent;
+        border: 1px solid #E2E2EA;
+    }
+    .composeAnswer .Footer .CallForAction:first-child span {
+        color: #696974;
+        font-weight: var(--semi-bold);
+    }
+    fieldset.TableLike.Narrow > label, fieldset.TableLike.Narrow > .Row > label, fieldset.TableLike.Narrow > .Value, fieldset.TableLike.Narrow > .Row > .Value, fieldset.TableLike > label, fieldset.TableLike > .Row > label {
+        color: var(--gray-dark-semi);
+    }
+    iframe.Signature {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .sections-wrapper {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+    }
+    .section-block::after {
+        background: var(--border-color);
+    }
+    .section-block.last::after {
+        background: transparent;
+    }
+    .field-wrapper > .title {
+        font-weight: var(--semi-bold);
+        color: var(--black);
+    }
+}

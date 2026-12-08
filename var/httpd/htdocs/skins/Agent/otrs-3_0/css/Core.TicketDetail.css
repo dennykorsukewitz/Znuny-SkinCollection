@@ -1,0 +1,42 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-3_0_22, skin "otrs-3_0", file "Core.TicketDetail.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #ArticleTableBody {
+        border-bottom: none;
+    }
+    .ArticleMailHeader {
+        border-bottom: 1px solid #C6C5C4;
+    }
+    .ControlRow .Icons a {
+        background: url(../img/zoom_active2.png) no-repeat 0 -32px;
+    }
+    .ControlRow .Icons a.Active {
+        background-position: 0 0;
+    }
+    .ControlRow .ArticleFilter.Icons .Active span {
+        background-position: 0 -16px;
+    }
+    .AttachmentElement {
+        border-bottom: 1px solid #E6E6E6;
+    }
+    .AttachmentElement h3 {
+        font-weight: bold;
+    }
+    .ItemRow a {
+        color: #000;
+    }
+    .ItemRow a:hover {
+        color: #666;
+    }
+}

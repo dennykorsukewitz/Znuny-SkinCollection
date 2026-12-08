@@ -1,0 +1,39 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Footer.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #Footer {
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+        background: var(--white);
+    }
+    #Footer a, #Footer ul li a {
+        color: #bbb;
+    }
+    #Footer ul li:first-child {
+        border: none;
+    }
+    #Footer a {
+        color: #999;
+    }
+    #Footer a span {
+        background: url(../img/signet_small_bw.png);
+        background-size: cover;
+    }
+    #Footer a:hover {
+        color: #555;
+    }
+    #Footer a:hover span {
+        background: url(../img/signet_small_bw_closed.png);
+        background-size: cover;
+    }
+}

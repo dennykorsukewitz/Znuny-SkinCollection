@@ -1,0 +1,431 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Components.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,
+projection,
+tv,
+handheld {
+    .badge {
+        background: var(--primary-color-rgb);
+        color: var(--black);
+        border-radius: var(--border-radius-sm);
+    }
+    .icon-hover, .icon-hover-md, .icon-hover-sm {
+        border-radius: var(--border-radius-xs);
+    }
+    label .icon-hover i, button .icon-hover i {
+        color: var(--gray-dark-semi);
+    }
+    .icon-hover-sm {
+        border-radius: var(--border-radius-xxs);
+    }
+    .icon-hover i, .icon-hover-md i, .icon-hover-sm i {
+        font-weight: var(--normal);
+        color: var(--gray-dark-semi);
+    }
+    .icon-hover:hover, .icon-hover-md:hover, .icon-hover-sm:hover {
+        background-color: var(--icon-hover-color-light);
+    }
+    ul:not(#HeaderToolBar)>li .icon-hover:hover, ul:not(#HeaderToolBar)>li .icon-hover-sm:hover, ul:not(#HeaderToolBar)>li .icon-hover-md:hover, .RemoveFromFavourites.icon-hover:hover {
+        background-color: var(--primary-color);
+    }
+    ul>li .icon-hover:hover i, ul>li .icon-hover-sm:hover i, ul>li .icon-hover-md:hover i, .RemoveFromFavourites.icon-hover:hover i {
+        color: var(--white);
+    }
+    div.card, span.card, form.card, fieldset.card, .Field.card, .card, div.card-item, span.card-item, form.card-item, fieldset.card-item, .Field.card-item, #ActivityDialogContent .Field.card, .card-item {
+        background: var(--white);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+    }
+    #ActivityDialogContent .TableLike {
+        border-radius: 0;
+    }
+    div.card-item, span.card-item, form.card-item, fieldset.card-item, .card-item {
+        background: var(--main-bg-color);
+    }
+    .card-title {
+        color: var(--black);
+    }
+    .card-title, h2.card-title {
+        font-weight: var(--semi-bold);
+    }
+    @media only screen and (max-width: 1599px) {
+        div.card-item::after {
+            background: var(--border-color);
+        }
+    }
+    @media (min-width: 1025px) and (max-width: 1599px) {
+        div.card-item, div.card-item>.Row {
+            background: none;
+            border: 0;
+        }
+    }
+    @media (min-width: 768px) and (max-width: 1024px) {
+        div.card-item, div.card-item>.Row {
+            background: none;
+            border: 0;
+        }
+    }
+    .pill {
+        color: var(--white) !important;
+        font-weight: var(--normal);
+        border: 0;
+        border-radius: var(--border-radius-xl);
+    }
+    ::-webkit-scrollbar, body::-webkit-scrollbar, body *::-webkit-scrollbar, div.InputField_TreeContainer::-webkit-scrollbar, .AllocationList::-webkit-scrollbar, textarea::-webkit-scrollbar, .scroll-bar-styled::-webkit-scrollbar {
+        border-left: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    textarea::-webkit-scrollbar {
+        border: 0;
+    }
+    .bar-no-left-border::-webkit-scrollbar, ::-webkit-scrollbar:horizontal {
+        border-left: 0;
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    body::-webkit-scrollbar-track, div.InputField_TreeContainer::-webkit-scrollbar-track, .AllocationList::-webkit-scrollbar-track, textarea::-webkit-scrollbar-track .scroll-bar-styled::-webkit-scrollbar-track {
+        box-shadow: none;
+    }
+    body::-webkit-scrollbar-thumb, div.InputField_TreeContainer::-webkit-scrollbar-thumb, .AllocationList::-webkit-scrollbar-thumb, textarea::-webkit-scrollbar-thumb, .scroll-bar-styled::-webkit-scrollbar-thumb, ::-webkit-scrollbar-thumb {
+        background-color: var(--color-scroll-bar);
+        outline: none;
+        border-radius: 20px;
+        border: 2px solid transparent;
+        background-clip: content-box;
+    }
+    ::placeholder, ::-webkit-input-placeholder, :-ms-input-placeholder, ::-ms-input-placeholder {
+        font-weight: var(--medium);
+        color: var(--gray-dark-semi);
+    }
+    .ui-datepicker-title {
+        font-weight: var(--medium);
+        color: var(--black);
+    }
+    .ui-datepicker-calendar thead {
+        font-weight: var(--medium);
+        color: var(--gray-dark-semi);
+    }
+    .ui-datepicker .ui-datepicker-calendar th {
+        font-weight: var(--normal);
+    }
+    .ui-datepicker td a:hover, .ui-datepicker td span:hover, .ui-state-hover, .ui-state-hover.ui-datepicker-prev-hover, .ui-state-hover.ui-datepicker-next-hover {
+        border: none !important;
+        color: var(--gray-dark-semi) !important;
+        background: var(--gray-light-semi) !important;
+    }
+    .ui-corner-all.ui-datepicker-prev, .ui-corner-all.ui-datepicker-next {
+        background: none;
+        color: var(--gray-dark-semi);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: 8px !important;
+    }
+    .ui-datepicker-days-cell-over, .ui-datepicker td.ui-datepicker-days-cell-over a, .ui-datepicker td a:active {
+        color: var(--white) !important;
+        background: var(--primary-color) !important;
+        border-radius: var(--border-radius-sm);
+    }
+    .voting .ArticleContent .voting-form .RateButtons>li:first-child, .voting .ArticleContent .voting-form .RateButtons>li:last-child {
+        color: var(--gray-dark-semi);
+    }
+    .voting .ArticleContent .voting-form .RateButton {
+        color: var(--black);
+    }
+    .voting .ArticleContent .voting-form .RateButton i {
+        color: var(--gray-dark-semi);
+    }
+    .voting .ArticleContent .voting-form .RateButton.RateChecked i.fa-star {
+        color: var(--primary-color);
+    }
+    .voting .ArticleContent .voting-form .RateButton:hover i.fa-star-o {
+        color: var(--black);
+    }
+    .voting .ArticleContent .voting-form .RateLabelBefore, .voting .ArticleContent .voting-form .RateLabelAfter {
+        color: var(--gray-dark-semi);
+        font-weight: bold;
+    }
+    .ValueRemove, .AddValue, .AddButton, .RemoveButton {
+        border-radius: var(--border-radius-xs);
+    }
+    .ValueRemove:not(.btn-main):hover, .AddValue:not(.btn-main):hover, .AddButton:not(.btn-main):hover, .RemoveButton:not(.btn-main):hover {
+        background-color: var(--icon-hover-color-light);
+    }
+    .ValueRemove i, .AddValue i, .AddButton i, .RemoveButton i {
+        font-weight: var(--normal);
+        color: var(--gray-dark-semi);
+    }
+    .AddButton:not(.btn-main), .RemoveButton:not(.btn-main) {
+        color: var(--black);
+    }
+    table .table-actions-button {
+        color: var(--primary-color);
+        font-weight: var(--medium);
+    }
+    table .table-actions-button:hover {
+        color: var(--primary-color-darker);
+    }
+    .SmallBox, .MessageBrowser, .MessageBox, .ACLNote {
+        border-radius: var(--border-radius-xxs);
+    }
+    .MessageBrowser .p-desc, .MessageBox>span {
+        color: var(--alert-close-icon-color);
+        font-weight: var(--normal);
+    }
+    .MessageBox p a {
+        color: var(--black);
+    }
+    .MessageBox.Error {
+        background: #f8d7da;
+        color: #721c24;
+    }
+    .MessageBox.Error>span, .MessageBox.Error i, .MessageBox.Error p>a {
+        color: #721c24;
+    }
+    .component-attachment {
+        background: var(--white);
+        border: var(--border-width) var(--border-solid) var(--border-input-color);
+        border-radius: var(--border-radius-sm);
+        background: var(--white);
+    }
+    fieldset .Field.component-attachment {
+        background: var(--white);
+    }
+    .AttachmentListContainer .Busy {
+        background: rgba(255, 255, 255, 0.5);
+    }
+    div.DnDUpload {
+        font-weight: var(--semi-bold);
+    }
+    input.AjaxDnDUpload.Error+div.DnDUpload {
+        color: var(--alert-error-icon-color);
+        border-color: var(--alert-error-border-color);
+    }
+    div.DnDUpload.DragOver {
+        border-style: dashed;
+        background: var(--overlay-bg);
+        color: #444;
+    }
+    .AttachmentListContainer table.AttachmentList {
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: 0;
+    }
+    table.AttachmentList tbody tr {
+        border: 0;
+        border-radius: var(--border-radius-xs);
+    }
+    table.AttachmentList tbody tr td {
+        font-weight: var(--medium);
+    }
+    table.AttachmentList tbody tr:nth-child(2n) td {
+        background-color: transparent;
+    }
+    table.AttachmentList tbody tr:hover td {
+        background: var(--table-td-even-bg);
+    }
+    table.AttachmentList tbody tr td {
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    table.AttachmentList tbody tr:first-child td {
+        border-top: none;
+    }
+    table.AttachmentList .Filename {
+        color: var(--primary-color);
+    }
+    table.AttachmentList .Filesize {
+        color: var(--gray-dark-semi);
+    }
+    .attachment-blocker {
+        background: #50B5FF10;
+        border-radius: 5px;
+    }
+    .TableList {
+        border-radius: var(--border-radius-sm);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .TableList thead tr th {
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .SidebarColumn .TableList tr:nth-child(1) td, .ContentColumn .TableList tr:nth-child(1) td {
+        border-top: 0;
+    }
+    .SidebarColumn .TableList td, .ContentColumn .TableList td {
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .SidebarColumn .TableList thead th, .ContentColumn .TableList thead th {
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .code-container {
+        background: var(--main-bg-color);
+        color: var(--black);
+    }
+    .code-container:not(:only-child) {
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .main-search-component .search-ticket fieldset.TableLike legend span {
+        border: 0;
+        font-weight: var(--semi-bold);
+    }
+    .attachment-widget .message .DownloadAttachment a {
+        border-radius: var(--border-radius-sm);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .attachment-widget .message .DownloadAttachment a:hover {
+        background: var(--table-td-even-bg);
+    }
+    .attachment-widget .message .DownloadAttachment a .file-name {
+        color: var(--primary-color);
+    }
+    .attachment-widget .message .DownloadAttachment a .file-weight {
+        color: var(--gray-dark-semi);
+    }
+    .attachment-widget .message .DownloadAttachment a .file-icon i {
+        color: var(--gray-dark-semi);
+    }
+    .ArticleAttachments li .inner-content {
+        border-radius: var(--border-radius-sm);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .ArticleAttachments li .file-name {
+        color: var(--primary-color);
+    }
+    .ArticleAttachments li .file-weight {
+        color: var(--gray-dark-semi);
+    }
+    .ArticleAttachments li .file-icon:hover {
+        background: var(--table-td-even-bg);
+    }
+    .ArticleAttachments li .file-icon i {
+        color: var(--gray-dark-semi);
+    }
+    .filter-items a span, .filter-items ul.ContextFunctions li.ContextSettings a span {
+        color: var(--primary-color);
+        font-weight: var(--normal);
+    }
+    .search-fileter-admin-widget .Header {
+        border-radius: 0;
+        border: 0;
+    }
+    @media only screen and (max-width: 1599px) {
+        .WidgetSimple.Widget-title-divider .TableLike :nth-last-child(2):after {
+            background: transparent;
+        }
+    }
+    .mini-list-widget .Tablelike li a div {
+        color: var(--primary-color);
+        font-weight: var(--medium);
+    }
+    .mini-list-widget .Tablelike li a p {
+        font-weight: var(--normal);
+    }
+    .settings-tree h4 {
+        color: var(--black);
+        font-weight: var(--medium);
+    }
+    .settings-tree li ul li ul li ul li.DataItem, .settings-tree ul.LastLevel>li.DataItem.Editable {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        background: var(--gray-light-semi);
+        color: var(--black);
+        border-radius: var(--border-radius-sm);
+    }
+    .LayoutPopup .inline-filter-field.card, .MainBox .inline-filter-field {
+        background: var(--main-bg-color);
+    }
+    .MainBox .inline-filter-field>.Header {
+        background: var(--white);
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .LayoutPopup .WidgetSimple.inline-filter-field .Content, .MainBox .WidgetSimple.inline-filter-field .Content {
+        border: 0;
+    }
+    .LayoutPopup .inline-filter-field .Content span input, .MainBox .inline-filter-field .Content span input {
+        background: var(--white);
+    }
+    .Pagination {
+        background: var(--white);
+    }
+    .Content>.Pagination:first-child {
+        border-top: 0;
+    }
+    .SidebarColumn .Pagination {
+        background: transparent;
+        border-top: 0;
+    }
+    .Pagination ul li:first-child:after {
+        background-color: transparent;
+    }
+    .Pagination li, .Pagination li span {
+        color: var(--gray-dark-semi);
+    }
+    .Pagination a {
+        color: var(--gray-dark-semi);
+    }
+    .Pagination .page-links a:hover {
+        border-radius: var(--border-radius-xs);
+        border-color: var(--border-color);
+    }
+    .Pagination .page-links a {
+        border-radius: var(--border-radius-xs);
+        border: var(--border-width) var(--border-solid) transparent;
+    }
+    .Pagination .page-links a:first-child::after {
+        background-color: var(--gray-light);
+    }
+    .Pagination .page-links a:hover {
+        background-color: var(--gray-light);
+        color: var(--gray-dark-semi);
+    }
+    .Pagination.page-links a:hover {
+        background: rgba(1, 1, 1, 0.08);
+    }
+    .Pagination .page-links a.pagination-travel-l, .Pagination .page-links a.pagination-travel-r, .Pagination .page-links a.pagination-travel-one-l, .Pagination .page-links a.pagination-travel-one-r {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .Pagination .page-links a.pagination-travel-l, .Pagination .page-links a.pagination-travel-one-l {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+        border-right: 0;
+    }
+    .Pagination .page-links a.pagination-travel-r, .Pagination .page-links a.pagination-travel-one-r {
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+    }
+    .Pagination a.Selected {
+        font-weight: bold;
+        color: var(--primary-color);
+    }
+    .Pagination a.Selected:hover {
+        background-color: transparent;
+        color: var(--primary-color);
+    }
+    .Pagination .PaginationLimit {
+        color: var(--alert-error-icon-color);
+    }
+    .Pagination a span {
+        background: url(../img/arrows.png) no-repeat;
+    }
+    .Pagination input {
+        font-family: inherit;
+    }
+    .TableFilterContainer .FilterRemove {
+        color: var(--gray-dark-semi);
+    }
+    .TableFilterContainer .FilterRemove:focus, .TableFilterContainer .FilterRemove:hover, .TableFilterContainer .FilterRemove:active {
+        color: var(--black);
+    }
+    span.TableFilterContainer>i, span.TableFilterContainer>button {
+        color: var(--gray-dark-semi);
+        background: unset;
+        border: 0;
+    }
+    .time-units-component .time-units-dropdown-element .field-wrapper label {
+        font-weight: var(--normal);
+    }
+}

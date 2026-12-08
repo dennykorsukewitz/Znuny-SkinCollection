@@ -7,14 +7,57 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 */
 
 /**
- * @package     Skin "Znuny 7.0 (Znuny Redesign)"
- * @section     Vars
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Vars.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
  */
 
 :root {
-    --main-bg-color: #fbfafa;
-    --menu-bg: #ffffff;
-    --menu-font: #251c17;
-    --sidebarcolumn-header-bg: #e8e8e8;
-    --modal-header-bg: #e8e8e8;
+    --main-bg-color: var(--gray-light-white);
+    --input-field-bg-color: var(--white);
+    --main-font-color: var(--black);
+    --normal: 400;
+    --medium: 500;
+    --semi-bold: 600;
+    --bold: 700;
+    --border-solid: solid;
+    --border-dashed: dashed;
+    --hover-brightness: brightness(1.2);
+    --main-transition: all ease .3s;
+    --icon-hover-color: var(--gray-regular);
+    --icon-hover-color-light: var(--gray-light);
+    --icon-hover-color-medium: var(--gray-medium-darker);
+    --menu-font: var(--black);
+    --menu-bg: var(--white);
+    --sidebarcolumn-header-bg: var(--gray-regular-light);
+    --widget-simple-bg: var(--white);
+    --submenu-preferences: var(--gray-dark);
+    --submenu-log: var(--warning-color);
+    --table-bg: var(--white);
+    --table-th-font-color: var(--black);
+    --table-td-hover-opacity: 0.5;
+    --table-tr-border-bottom: var(--gray-light-semi);
+    --bread-crumb: var(--gray-dark-semi);
+    --bread-crumb-active: var(--black);
+    --pill-color-selected: var(--gray-light-ultra);
+    --text-message-color: var(--black);
+    --disabled-input-color: var(--disabled-input);
+    --inlactions-text-color: var(--white);
+    --inlactions-bg-color: var(--black);
+    --modal-col-text-color: var(--gray-darker);
+    --modal-header-bg: var(--gray-regular-light);
+    --btn-primary-text: var(--white);
+    --btn-primary-text-hover: var(--btn-primary-text);
+    --btn-text-color: var(--white);
+    --btn-text-color-ghost: var(--gray-darker);
+    --btn-ghost-text: var(--black);
+    --btn-ghost-text-hover: var(--btn-primary-text);
+    --btn-ghost-background: transparent;
+    --btn-ghost-background-hover: var(--primary-color);
+    --btn-cancel-ghost-text: var(--gray-dark);
+    --btn-cancel-ghost-bg: var(--white);
+    --btn-cancel-ghost-bg-hover: var(--border-color);
+    --btn-dropdown-bg-color: var(--primary-color);
+    --btn-dropdown-font-weight: var(--bold);
+    --btn-dropdown-color: var(--main-font-color);
+    --btn-filter-dropdown-hover-color: var(--gray-light);
 }

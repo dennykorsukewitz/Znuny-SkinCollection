@@ -1,0 +1,95 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-6_0_48, skin "znuny-6_0", file "Core.Header.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #Header {
+        background: #333;
+        color: #FFF;
+    }
+    #ToolBar .Extended input[type=text] {
+        background: #444;
+        border: 1px solid #333;
+        box-shadow: none;
+        color: #aaa;
+    }
+    #ToolBar .Extended.SearchFulltext:before {
+        font-family: FontAwesome;
+        color: #777;
+    }
+    #ToolBar .Extended input[type=text]::-webkit-input-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]:-moz-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]::-moz-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]:-ms-input-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]::-ms-input-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]:focus::-webkit-input-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus:-moz-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus::-moz-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus:-ms-input-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus::-ms-input-placeholder {
+        color: #555;
+    }
+    #NavigationContainer > a {
+        background: #f3960d;
+        color: #FFFFFF;
+        font-weight: bold;
+    }
+    #NavigationContainer > .fa-check {
+        color: #777;
+    }
+    #Navigation > li > a {
+        color: #DDD;
+    }
+    #Navigation > li > a:after {
+        background: #f92;
+    }
+    #Navigation > li:hover > a, #Navigation > li:active > a {
+        color: #FFF;
+    }
+    #Navigation > .Selected > a {
+        color: #FFF;
+    }
+    #Navigation > .Active > ul {
+        background: #333;
+    }
+    #Navigation > .Active > ul > li:hover {
+        background: #FF9922;
+    }
+    #Navigation > .Active > ul > li:hover > a {
+        color: #000;
+    }
+    #Navigation > .Active > ul > li > a {
+        color: #DDD;
+        border-bottom: 1px solid #222;
+    }
+    #Navigation > .Active > ul > li:last-child > a {
+        border-bottom: none;
+    }
+}

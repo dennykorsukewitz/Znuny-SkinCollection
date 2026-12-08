@@ -1,0 +1,197 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-6_0_48, skin "znuny-6_0", file "Core.Table.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .DataTable tbody td:last-child, .TableSmall tbody td:last-child {
+        border-right: none;
+    }
+    .TableSmall tbody tr:hover td, .TableSmall tbody tr:active td.Clickable {
+        background: #FCB24B;
+    }
+    tbody tr.UnreadArticles td {
+        font-weight: bold !important;
+    }
+    .DataTable tr:hover, .TableSmall tr:hover {
+        color: #000;
+    }
+    .DataTable {
+        background-color: #FDFDFD;
+        border: 1px solid #ddd;
+    }
+    .DataTable thead {
+        background: #eeeeee;
+    }
+    .DataTable thead th {
+        color: #4B4B4B;
+        background: #eee;
+        border-bottom: 1px solid #ddd;
+        border-right: 1px solid #CCC;
+    }
+    .RTL .DataTable thead th {
+        border-left: 1px solid #CCC;
+        border-right: none;
+    }
+    .DataTable thead th label {
+        color: #4B4B4B !important;
+    }
+    .DataTable thead th:last-child {
+        border-right: none;
+    }
+    .RTL .DataTable thead th:last-child {
+        border-left: none;
+    }
+    .DataTable thead .SortAscending a, .DataTable thead .SortDescending a {
+        color: #2A2A2A;
+        background: #ccc;
+    }
+    .DataTable tbody td {
+        border-right: 1px dotted #CCC;
+    }
+    .DataTable tbody td:last-child {
+        border-right: none;
+    }
+    .RTL .DataTable tbody td:last-child {
+        border-left: none;
+    }
+    .DataTable tr:first td {
+        border-top: 1px solid #EEE;
+    }
+    .DataTable tr td.Highlight {
+        background-color: #EEE;
+    }
+    .DataTable tr:nth-child(even) td.Highlight {
+        background-color: #E5E5E5;
+    }
+    .DataTable tr td.Highlight {
+        border-right: 1px solid #CCC;
+    }
+    .DataTable tr td.Highlight:last-child {
+        border-right: none;
+    }
+    .DataTable tr:hover td a {
+        color: #000;
+    }
+    .DataTable thead th.QueueOverviewTotals, .Row td.QueueOverviewTotals, .Row a.QueueOverviewTotals {
+        font-weight: bold;
+    }
+    .DataTable .Row td.QueueOverviewTotals {
+        color: #4B4B4B;
+        border-top: 1px dotted #CCCCCC;
+    }
+    .Sortable.DataTable .SortAscending, .Sortable.DataTable .SortDescending {
+        border-top-color: #DDD;
+        border-right-color: #AAA;
+        border-bottom-color: #999;
+    }
+    .TableSmall {
+        color: #303030;
+        border-top: 1px solid #ccc;
+        border-bottom: 1px solid #ccc;
+        background: #FFF;
+    }
+    .TableSmall thead {
+        border-bottom: none;
+    }
+    .TableSmall thead th {
+        border-right: 1px solid #ccc;
+        border-bottom: 1px solid #ccc;
+        background: #EEEEEE;
+    }
+    .TableSmall thead th:last-child {
+        border-right: 0px;
+    }
+    .RTL .TableSmall thead th {
+        background-position: left bottom;
+    }
+    .TableSmall thead a, .TableSmall thead span {
+        color: #4A4A4A;
+    }
+    .TableSmall thead span {
+        color: #000;
+    }
+    thead .SortAscending a, thead .headerSortUp a, thead .SortDescending a, thead .headerSortDown a {
+        color: #000;
+    }
+    .TableSmall thead a span.Flag {
+        background-color: #999;
+    }
+    .TableSmall td {
+        background-color: #FDFDFD;
+        border-right: 1px dotted #CCC;
+    }
+    .RTL .TableSmall td {
+        border-right: none;
+        border-left: 1px dotted #CCC;
+    }
+    .TableSmall td a {
+        color: #303030;
+    }
+    .TableSmall tr:hover td a, .TableSmall tr.Active td a {
+        color: #000;
+    }
+    .TableSmall td a.DynamicFieldLink {
+        color: #FF7722;
+    }
+    .TableSmall tr:hover td a.DynamicFieldLink, .TableSmall tr.Active td a.DynamicFieldLink {
+        color: #FFFFFF;
+    }
+    .TableSmall tr:nth-child(even) td {
+        background-color: #F5F5F5;
+    }
+    .TableSmall tbody td span.Direction i, .DataTable tbody td span.Direction i {
+        color: #555;
+    }
+    .TableSmall tbody td span.Direction.Incoming .fa-long-arrow-left, .DataTable tbody td span.Direction.Incoming .fa-long-arrow-left, .TableSmall tbody td span.Direction.Outgoing .fa-long-arrow-right, .DataTable tbody td span.Direction.Outgoing .fa-long-arrow-right {
+        color: #000;
+    }
+    .TableSmall tbody td a.Attachment, .DataTable tbody td a.Attachment {
+        font-weight: normal;
+    }
+    .TableSmall tbody td a.Attachment i, .DataTable tbody td a.Attachment i {
+        color: #000;
+    }
+    .TableContextSettings a {
+        background: url(../img/contextsettings.png) no-repeat 5px 4px;
+    }
+    #ArticleTable thead {
+        background: #f0f0f0;
+        background: -moz-linear-gradient(top,  #f0f0f0 0%, #eaeaea 100%);
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#f0f0f0), color-stop(100%,#eaeaea));
+        background: -webkit-linear-gradient(top,  #f0f0f0 0%,#eaeaea 100%);
+        background: -o-linear-gradient(top,  #f0f0f0 0%,#eaeaea 100%);
+        background: -ms-linear-gradient(top,  #f0f0f0 0%,#eaeaea 100%);
+        background: linear-gradient(to bottom,  #f0f0f0 0%,#eaeaea 100%);
+    }
+    #OverviewBody.Overview.TicketList table.TableSmall.NoCellspacing {
+        border-left: 1px solid #CCC;
+        border-right: 1px solid #CCC;
+    }
+    .Handle a {
+        background: transparent url(../img/handle.png) no-repeat;
+    }
+    .TableSmall thead span.Gray {
+        color: #444;
+    }
+    .ColumnFilter + .AJAXLoader {
+        background-color: #eee;
+    }
+    .DataTable thead th.DashboardHeader .ColumnSettingsTrigger i, .TableSmall thead th.OverviewHeader .ColumnSettingsTrigger i {
+        color: #777777;
+    }
+    td i {
+        color: #999;
+    }
+    tr:hover td i, tr:hover td a i, td a:hover i {
+        color: #000;
+    }
+}

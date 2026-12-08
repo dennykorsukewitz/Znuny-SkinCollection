@@ -1,0 +1,449 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Header.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #Header {
+        background: var(--menu-bg);
+        color: var(--menu-font);
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    #Header #Logo {
+        background-color: transparent;
+        background-repeat: no-repeat;
+        background-size: contain;
+    }
+    @media only screen and (max-width: 1024px) {
+        #Header #Logo {
+            background-size: contain;
+            background-position: center;
+        }
+    }
+    @media only screen and (max-width: 1024px) {
+        #HeaderToolBar {
+            border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+        }
+    }
+    #HeaderToolBar li .icon-hover-md i, #HeaderToolBar li .icon-hover-md:hover i {
+        color: var(--gray-dark);
+    }
+    .UserAvatar > a {
+        border: none;
+        border-radius: 4px;
+        background: transparent;
+    }
+    .UserAvatar:hover > a {
+        background-color: var(--gray-light);
+    }
+    .UserAvatar img {
+        border: 1px solid transparent;
+        border-radius: 50px;
+    }
+    .UserAvatar_submenu {
+        background: var(--menu-bg);
+        color: var(--menu-font);
+        box-shadow: var(--menu-box-shadow);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-xs);
+    }
+    @media only screen and (max-width: 1024px) {
+        .UserAvatar_submenu {
+            border-radius: 0;
+        }
+    }
+    .UserAvatar_submenu > label {
+        font-weight: var(--medium);
+        color: var(--black);
+    }
+    .UserAvatar_submenu > label:before {
+        background: var(--gray-light);
+    }
+    .UserAvatar_submenu a, .UserAvatar_submenu span {
+        color: var(--black);
+        font-weight: var(--medium) !important;
+    }
+    .UserAvatar_title {
+        color: var(--gray-dark-semi) !important;
+    }
+    .UserAvatar div:after {
+        border: solid transparent;
+        border-color: none;
+        border-bottom-color: none;
+        border-width: 0;
+    }
+    .UserAvatar div a {
+        color: var(--menu-font);
+        border-bottom: none;
+        border-radius: var(--border-radius-xs);
+    }
+    .UserAvatar .UserAvatar_submenu i {
+        color: var(--gray-dark);
+    }
+    .UserAvatar_submenu a:last-child {
+        color: var(--warning-color);
+        border-radius: var(--border-radius-xs);
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+    }
+    .btn-divider > span:last-child a:last-child:after {
+        background: var(--gray-light);
+    }
+    #HeaderToolBar li.UserAvatar .UserAvatar_submenu a:hover {
+        border-radius: var(--border-radius-xs);
+        background: var(--gray-light);
+    }
+    #HeaderToolBar li.UserAvatar .UserAvatar_submenu a:last-child i {
+        color: var(--warning-color);
+    }
+    i.fa-caret-down, i.fa-caret-up {
+        text-shadow: none;
+        color: var(--gray-dark);
+    }
+    @media only screen and (max-width: 1024px) {
+        #HeaderToolBar li.logo-navigation-wrapper .logo-navigation {
+            background: url(../img/znuny-logo-black.svg) no-repeat;
+            background-size: contain;
+        }
+    }
+    .search-bar-container a {
+        color: var(--black);
+    }
+    .component-wrapper .search-bar-container form .component-wrapper {
+        background: white;
+        border-radius: var(--border-radius-xs);
+        box-shadow: var(--menu-box-shadow);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .search-dropdown-top input, .search-bar-container i {
+        color: var(--gray-dark-semi);
+    }
+    .search-dropdown-top:after {
+        background: var(--gray-light-semi);
+    }
+    .search-dropdown-bottom .title {
+        font-weight: var(--bold);
+        color: var(--black);
+    }
+    #HeaderToolBar .icon-container a.ActivityIcon {
+        color: var(--gray-dark);
+        background: transparent;
+        border-radius: var(--border-radius-xs);
+    }
+    #HeaderToolBar .icon-container a.ActivityIcon:hover, #HeaderToolBar .dropdown-container:hover .ActivityIcon {
+        background: var(--gray-light);
+    }
+    #HeaderToolBar .icon-container a.ActivityIcon i {
+        font-weight: normal !important;
+        text-shadow: none;
+    }
+    a.ActivityIcon + .dropdown-menu .dropdown-item .icon-hover {
+        border-radius: var(--border-radius-xxs);
+    }
+    a.ActivityIcon + .dropdown-menu .dropdown-item .icon-hover:hover {
+        background-color: var(--icon-hover-color-medium);
+    }
+    a.ActivityIcon + .dropdown-menu .dropdown-item .icon-hover:hover i {
+        color: var(--gray-dark);
+    }
+    .dropdown-menu, .dropdown-search-menu {
+        background: var(--menu-bg);
+        box-shadow: var(--menu-box-shadow);
+        border-radius: var(--border-radius-xs);
+    }
+    @media only screen and (max-width: 1024px) {
+        .dropdown-menu.right {
+            border-radius: 0;
+        }
+    }
+    .dropdown-filter:hover label {
+        background-color: var(--btn-filter-dropdown-hover-color);
+    }
+    .dropdown-item, .dropdown-filter .dropdown-menu li {
+        border-radius: var(--border-radius-xs);
+    }
+    .dropdown-item, .dropdown-item a, .dropdown-item.Selected a {
+        color: var(--menu-font);
+    }
+    .dropdown-item.Selected a {
+        font-weight: var(--bold);
+    }
+    .dropdown-item:hover, .dropdown-filter .dropdown-menu li:hover {
+        background: var(--gray-light);
+    }
+    .dropdown-item .textWrapper {
+        color: var(--menu-font);
+    }
+    .dropdown-item .iconWrapper {
+        color: var(--gray-dark);
+        background: transparent;
+    }
+    .dropdown-item .iconWrapper i {
+        font-weight: normal !important;
+        text-shadow: none;
+    }
+    .activity-dropdown {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+    }
+    .activity-dropdown .iconWrapper {
+        border-radius: 100%;
+        color: var(--white);
+        background: var(--primary-color);
+    }
+    .activity-dropdown-inner .ActivityHeader {
+        font-weight: var(--semi-bold);
+    }
+    .activity-dropdown .dropdown-item::before {
+        background: var(--gray-light);
+    }
+    .activity-dropdown p {
+        font-weight: var(--normal);
+        color: var(--black);
+    }
+    .activity-title {
+        font-weight: var(--semi-bold) !important;
+    }
+    .activity-time {
+        color: var(--gray-dark) !important;
+    }
+    .activity-new {
+        background: var(--warning-color);
+        border: 2px solid var(--white);
+        border-radius: var(--border-radius-md);
+        color: var(--white);
+    }
+    #ToolBar .Extended input[type=text] {
+        background: #444;
+        border: 1px solid #333;
+        box-shadow: none;
+        color: #aaa;
+    }
+    #ToolBar .Extended.SearchFulltext:before {
+        font-family: FontAwesome;
+        color: #777;
+    }
+    #ToolBar .Extended input[type=text]::-webkit-input-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]:-moz-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]::-moz-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]:-ms-input-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]::-ms-input-placeholder {
+        color: #999;
+    }
+    #ToolBar .Extended input[type=text]:focus::-webkit-input-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus:-moz-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus::-moz-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus:-ms-input-placeholder {
+        color: #555;
+    }
+    #ToolBar .Extended input[type=text]:focus::-ms-input-placeholder {
+        color: #555;
+    }
+    @media only screen and (max-width: 1024px) {
+        #NavigationContainer, .RTL #NavigationContainer {
+            background: var(--white);
+        }
+    }
+    #NavigationContainer > a {
+        background: #f3960d;
+        color: #FFFFFF;
+        font-weight: bold;
+    }
+    #NavigationContainer > .fa-check {
+        color: #777;
+    }
+    #ToolBar a.CallForAction {
+        background: var(--menu-bg);
+        font-weight: var(--semi-bold);
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+        border-radius: var(--border-radius-sm);
+    }
+    #ToolBar a.CallForAction:hover {
+        background: var(--primary-color);
+    }
+    #ToolBar a.CallForAction:hover span {
+        color: var(--white);
+    }
+    #ToolBar a.CallForAction span i {
+        text-shadow: none;
+    }
+    @media only screen and (max-width: 1024px) {
+        #Navigation > li {
+            background: none;
+            box-shadow: none;
+            border: 0px;
+            border-top: 0;
+            border-radius: 0;
+        }
+    }
+    #Navigation > li > a {
+        color: var(--menu-font);
+    }
+    @media only screen and (max-width: 1024px) {
+        #Navigation > li > a {
+            font-weight: normal;
+        }
+    }
+    #Navigation > li > a:after {
+        background: var(--primary-color);
+        border-radius: var(--border-radius-xs) var(--border-radius-xs) 0 0;
+    }
+    @media only screen and (max-width: 1024px) {
+        #Navigation > li > a:after {
+            border-radius: 0;
+        }
+    }
+    #Navigation > li:hover > a, #Navigation > li:active > a {
+        color: var(--primary-color);
+    }
+    #Navigation > .Selected > a {
+        color: var(--primary-color);
+    }
+    @media only screen and (max-width: 1024px) {
+        #Navigation > .Selected, #Navigation > li:hover {
+            color: var(--white);
+        }
+        #Navigation > .Selected a, #Navigation > li:focus a, #Navigation > li:hover a {
+            background: var(--primary-color);
+            color: var(--white);
+            border-radius: 0 var(--border-radius-menu-mobile) var(--border-radius-menu-mobile) 0;
+        }
+    }
+    @media only screen and (max-width: 1024px) {
+        #Navigation > li > a i {
+            color: var(--black);
+        }
+        #Navigation > li.Selected > a i {
+            color: var(--white);
+        }
+        #Navigation > li.Selected.Active > a span, #Navigation > li.Selected.Active > a i {
+            color: var(--black);
+        }
+        #Navigation > li#nav-search {
+            border-top: var(--border-width) var(--border-solid) var(--border-color);
+        }
+        #Navigation > li#nav-search > a {
+            border: var(--border-width) var(--border-solid) var(--primary-color);
+            border-radius: var(--border-radius-menu-mobile);
+        }
+    }
+    #Navigation > .Active > ul {
+        background: var(--menu-bg);
+        box-shadow: var(--menu-box-shadow);
+        border-radius: var(--border-radius-xs);
+    }
+    #Navigation > .Active > ul > li:hover {
+        background: none;
+    }
+    #Navigation > .Active > ul:hover > li > a {
+        color: var(--menu-font);
+    }
+    #Navigation > .Active > ul > li:hover > a {
+        color: var(--menu-font);
+        background: var(--gray-light);
+    }
+    #Navigation > .Active > ul > li > a {
+        color: var(--menu-font);
+        border-bottom: none;
+        border-radius: var(--border-radius-xs);
+    }
+    #Navigation > .Active > ul > li:last-child > a {
+        border-bottom: none;
+    }
+    @media only screen and (max-width: 1024px) {
+        #Navigation > .Active > a, #Navigation > .Active:hover > a, #Navigation > .Selected.Active > a, #Navigation > .Selected.Active:hover > a {
+            background: var(--gray-light);
+            border-radius: 0 var(--border-radius-menu-mobile) var(--border-radius-menu-mobile) 0;
+        }
+    }
+    .HeaderFilter .fa-plus-square {
+        color: var(--plus-color);
+    }
+    .dropdown-filter .btn-dropdown:hover .btn-text {
+        color: var(--black);
+    }
+    .btn-dropdown {
+        border-width: var(--btn-dropdown-border-width) !important;
+        border-radius: var(--btn-dropdown-border-radius) !important;
+    }
+    .btn-dropdown:hover {
+        background-color: var(--primary-color);
+    }
+    .dropdown-filter .btn-dropdown:hover {
+        background-color: var(--btn-filter-dropdown-hover-color);
+    }
+    .btn-dropdown:hover .btn-wrapper {
+        color: var(--white) !important;
+    }
+    .btn-dropdown .btn-wrapper {
+        color: var(--btn-dropdown-color);
+        border: none;
+        border-radius: var(--border-radius-sm);
+        text-shadow: none;
+    }
+    .btn-text {
+        font-weight: var(--btn-dropdown-font-weight);
+    }
+    .toolbar-row-wrapper .toolbar-row {
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+        background: var(--white);
+    }
+    .toolbar-row-wrapper .toolbar-row .component-wrapper {
+        color: var(--black);
+        border-left: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .toolbar-row-wrapper .toolbar-row .component-wrapper:first-child {
+        border-left: 0;
+    }
+    .toolbar-row-wrapper .toolbar-row .component-wrapper:last-child {
+        border-left: 0;
+    }
+    @media only screen and (max-width: 1024px) {
+        .toolbar-row-wrapper .toolbar-row .component-wrapper.component-last-views {
+            border: 0;
+            border-top: var(--border-width) var(--border-solid) var(--border-color);
+        }
+    }
+    .toolbar-row-wrapper .toolbar-row ul li a .iconWrapper {
+        background: transparent;
+        color: var(--gray-dark);
+    }
+    .toolbar-row-wrapper .toolbar-row ul li a .iconWrapper i {
+        color: var(--gray-dark);
+        font-weight: normal !important;
+        text-shadow: none;
+    }
+    .toolbar-row-wrapper .toolbar-row ul li a .iconWrapper span.Counter {
+        background: var(--warning-color);
+        border-radius: var(--border-radius-md);
+        color: var(--white);
+        border: 2px solid var(--white);
+    }
+    .btn-toggle, .btn-toggle.icon-hover {
+        background: var(--white);
+        border-radius: 0 0 var(--border-radius-xxs) var(--border-radius-xxs);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+}

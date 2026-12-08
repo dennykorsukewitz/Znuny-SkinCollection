@@ -1,0 +1,118 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-4_0_34, skin "otrs-4_0", file "Core.Form.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    input[type=text], input[type=password], input[type=email], textarea, select[multiple=multiple] {
+        border: 1px solid #C9C9C9;
+        border-top-color: #C0C0C0;
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        background-color: #FFF;
+        box-shadow: inset 1px 1px 3px #eee, inset -1px -1px 3px #eee;
+    }
+    select[multiple=multiple] {
+        box-shadow: inset 1px 1px 3px #eee, inset -1px -1px 3px #eee;
+    }
+    input[type=text], input[type=password], input[type=email], textarea {
+        color: #333;
+    }
+    input[type=text]:focus, input[type=password]:focus, input[type=email]:focus, textarea:focus {
+        border-color: #F92;
+    }
+    textarea {
+        font-family: monospace,fixed;
+    }
+    a.CertificateRelationAdd, button.CertificateRelationAdd, a.CertificateRead, button.Add, a.Add, button.Remove, a.Remove, button.TrashCan, a.TrashCan, button.Reset, a.Reset {
+        border-style: none;
+    }
+    button.Add, a.Add {
+        background: url(../img/filter_add.png) no-repeat center;
+    }
+    button.CertificateRelationAdd, a.CertificateRelationAdd {
+        background: url(../img/icons/certificate-plus.png) no-repeat center;
+    }
+    a.CertificateRead {
+        background: url(../img/icons/certificate.png) no-repeat center;
+    }
+    button.Remove, a.Remove {
+        background: url(../img/filter_remove.png) no-repeat center;
+    }
+    .AddButton, .RemoveButton {
+        color: #000;
+    }
+    .GetAllAJAX {
+        color: #333;
+    }
+    .GenericAgentClearSelect {
+        color: #333;
+    }
+    .ShowTreeSelection {
+        color: #333;
+    }
+    .ShowTreeSelection:focus {
+        color: #f92;
+    }
+    #TreeContainer #TreeSearch span {
+        color: #AAAAAA;
+        font-weight: bold;
+    }
+    form fieldset {
+        border: none;
+    }
+    .FieldExplanation {
+        color: #888;
+    }
+    .SidebarColumn .FieldExplanation.Error {
+        border: 1px solid #F03432;
+        color: #F03432;
+    }
+    form label.Mandatory {
+        color: black !important;
+    }
+    form label.Mandatory span.Marker {
+        font-weight: bold;
+    }
+    form label.LabelError {
+        color: #ff505e !important;
+    }
+    .CustomerContainer, .CcCustomerContainer, .BccCustomerContainer {
+        background-color: #F2F2F2;
+        border: 1px solid #CCCCCC;
+        box-shadow: inset 1px 1px 5px #ccc;
+        border-radius: 2px;
+    }
+    .CustomerContainer .CustomerTicketText.MainCustomer {
+        background-color: #F7ECC3;
+        border: 1px solid #E8CC8B;
+    }
+    .CustomerContainer .BoxLabel, .CcCustomerContainer .BoxLabel, .BccCustomerContainer .BoxLabel {
+        background-color: #CCCCCC;
+        text-shadow: 1px 1px 1px #FFFFFF;
+        color: #555;
+    }
+    form input.Error, form textarea.Error {
+        border-color: #ff505e;
+    }
+    fieldset.TableLike > label, fieldset.TableLike > .Row > label {
+        color: #929292;
+        text-shadow: 0 1px 0 #FAFAFA;
+    }
+    fieldset.TableLike > .Field label, fieldset.TableLike > .Row > .Field label {
+        color: #929292;
+    }
+    iframe.Signature {
+        border: 1px solid #888;
+    }
+    .AJAXLoader {
+        background: url("../img/loader.gif") no-repeat right center;
+    }
+}

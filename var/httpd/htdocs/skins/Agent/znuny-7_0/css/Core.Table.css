@@ -1,0 +1,313 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Table.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .DataTable tbody td:last-child, .TableSmall tbody td:last-child {
+        border-right: none;
+    }
+    .TableSmall tbody tr:hover td, .TableSmall tbody tr:active td.Clickable {
+        background: var(--primary-color-rgb);
+    }
+    tbody tr.UnreadArticles td {
+        font-weight: var(--bold);
+    }
+    .DataTable tr:hover, .TableSmall tr:hover {
+        color: #000;
+    }
+    .TableSmall tr td div, .TableSmall tr td a {
+        color: var(--table-text-color);
+    }
+    .DataTable {
+        background-color: var(--table-bg);
+        border: none;
+    }
+    .DataTable.border {
+        border-radius: var(--border-radius-xs);
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+    }
+    .DataTable#UserRoles, .DataTable#UserGroups {
+        border-radius: var(--border-radius-sm);
+        background: none;
+    }
+    .DataTable thead {
+        background: var(--table-th-bg);
+    }
+    table thead a {
+        font-weight: var(--semi-bold);
+    }
+    .SidebarColumn .DataTable thead th {
+        background: var(--table-td-even-bg);
+    }
+    .DataTable thead th, .DataTable thead th.DashboardHeader, .TableSmall thead th, .TableSmall thead a, .TableSmall thead span {
+        font-weight: var(--semi-bold);
+        color: var(--table-text-color);
+        background: var(--table-th-bg);
+    }
+    tr th a, tr th a:hover {
+        color: inherit;
+    }
+    .ContentColumn .DataTable:not(.TableList) thead th {
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    thead tr:not(:only-child):first-child th:last-child {
+        border: 0;
+    }
+    .AdminManagement .ContentColumn .DataTable thead th, .WidgetSimple form:first-child .DataTable thead th, .WidgetSimple .Content table.DataTable:first-child thead th {
+        border-top: 0;
+    }
+    .TicketZoom tbody tr td a.LinkObjectLink:first-child {
+        color: var(--primary-color);
+    }
+    .RTL .DataTable thead th {
+        border-left: 1px solid #CCC;
+        border-right: none;
+    }
+    .DataTable thead th label {
+        color: inherit;
+        font-weight: inherit;
+    }
+    .DataTable thead th:last-child {
+        border-right: none;
+    }
+    .RTL .DataTable thead th:last-child {
+        border-left: none;
+    }
+    .DataTable tbody tr.Invalid td {
+        background-color: var(--tr-disabled-bg);
+        color: var(--tr-disabled-text);
+    }
+    .DataTable tbody td {
+        border-right: none;
+        color: #44444F;
+    }
+    .DataTable tbody td:last-child {
+        border-right: none;
+    }
+    .RTL .DataTable tbody td:last-child {
+        border-left: none;
+    }
+    .DataTable tr:first td {
+        border-top: none;
+    }
+    .DataTable tr:nth-child(even) td:not(:first-child:last-child) {
+        background-color: var(--table-td-even-bg);
+    }
+    .DataTable .FilterMessage tr:nth-child(even) td {
+        background-color: unset;
+    }
+    .DataTable tr td.Highlight {
+        border-right: 1px solid #CCC;
+    }
+    .DataTable tr td.Highlight:last-child {
+        border-right: none;
+    }
+    .DataTable tr td a, .DataTable tr:hover td a {
+        color: var(--main-font-color);
+    }
+    .DataTable tr td em a {
+        color: var(--primary-color);
+    }
+    .DataTable tr:hover td em a {
+        color: var(--primary-color-darker);
+    }
+    .DataTable thead th.QueueOverviewTotals, .Row td.QueueOverviewTotals, .Row a.QueueOverviewTotals {
+        font-weight: bold;
+    }
+    .DataTable .Row td.QueueOverviewTotals {
+        color: #4B4B4B;
+        border-top: 1px dotted #CCCCCC;
+    }
+    .Sortable.DataTable th a, .Sortable.DataTable th span {
+        color: var(--black);
+    }
+    .Sortable.DataTable .SortAscending, .Sortable.DataTable .SortDescending {
+        border-top-color: #DDD;
+        border-right-color: #AAA;
+        border-bottom-color: #999;
+    }
+    .TableSmall {
+        color: var(--main-font-color);
+        border-top: 0;
+        border-bottom: 0;
+        background: transparent;
+        border-radius: 0;
+    }
+    .TableSmall thead {
+        border-bottom: none;
+    }
+    .TableSmall thead th:last-child {
+        border-right: 0px;
+    }
+    .RTL .TableSmall thead th {
+        background-position: left bottom;
+    }
+    .TableSmall thead span {
+        color: #000;
+    }
+    thead .SortAscending a, thead .headerSortUp a, thead .SortDescending a, thead .headerSortDown a {
+        color: #000;
+    }
+    .TableSmall thead a span.Flag {
+        background-color: #999;
+    }
+    .TableSmall td {
+        background-color: var(--white);
+        border-right: none;
+        border-bottom: var(--border-width) var(--border-solid) var(--table-tr-border-bottom);
+    }
+    .RTL .TableSmall td {
+        border-right: none;
+        border-left: none;
+    }
+    .TableSmall td a {
+        color: #303030;
+    }
+    .TableSmall tr:hover td a, .TableSmall tr.Active td a {
+        color: #000;
+    }
+    .TableSmall td a.DynamicFieldLink {
+        color: #FF7722;
+    }
+    .TableSmall tr:hover td a.DynamicFieldLink, .TableSmall tr.Active td a.DynamicFieldLink {
+        color: #FFFFFF;
+    }
+    .TableSmall tr:nth-child(even) td {
+        background-color: var(--table-td-even-bg);
+    }
+    .TableSmall tbody td span.Direction i, .DataTable tbody td span.Direction i {
+        color: #555;
+    }
+    .TableSmall tbody td span.Direction.Incoming .fa-long-arrow-left, .DataTable tbody td span.Direction.Incoming .fa-long-arrow-left, .TableSmall tbody td span.Direction.Outgoing .fa-long-arrow-right, .DataTable tbody td span.Direction.Outgoing .fa-long-arrow-right {
+        color: #000;
+    }
+    .TableSmall tbody td a.Attachment, .DataTable tbody td a.Attachment {
+        font-weight: normal;
+    }
+    .TableSmall tbody td a.Attachment i, .DataTable tbody td a.Attachment i {
+        color: #000;
+    }
+    .TableContextSettings a {
+        background: url(../img/contextsettings.png) no-repeat 5px 4px;
+    }
+    .TicketZoom .TicketList table thead th {
+        background: var(--main-bg-color);
+    }
+    .TicketList table i.fa-exchange, .TicketList table i.fa-paperclip {
+        color: var(--gray-darker);
+    }
+    #ArticleTable thead {
+        background: #f0f0f0;
+        background: -moz-linear-gradient(top,  #f0f0f0 0%, #eaeaea 100%);
+        background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#f0f0f0), color-stop(100%,#eaeaea));
+        background: -webkit-linear-gradient(top,  #f0f0f0 0%,#eaeaea 100%);
+        background: -o-linear-gradient(top,  #f0f0f0 0%,#eaeaea 100%);
+        background: -ms-linear-gradient(top,  #f0f0f0 0%,#eaeaea 100%);
+        background: linear-gradient(to bottom,  #f0f0f0 0%,#eaeaea 100%);
+    }
+    .Handle a {
+        background: transparent url(../img/handle.png) no-repeat;
+    }
+    .TableSmall thead span.Gray {
+        color: var(--table-text-color);
+    }
+    .DataTable .ColumnFilter {
+        background: var(--gray-light);
+    }
+    .ColumnFilter + .AJAXLoader {
+        background: none;
+    }
+    #Ticket {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-top: 0;
+    }
+    #Ticket, #Ticket .DataTable {
+        border-bottom-left-radius: var(--border-radius-sm);
+        border-bottom-right-radius: var(--border-radius-sm);
+    }
+    .SortAscendingLarge > a, .SortDescendingLarge > a {
+        color: red;
+        font-weight: bold;
+    }
+    .SortDescendingLarge > a + a:after {
+        background-color: red;
+    }
+    .DataTable thead th.DashboardHeader span.Gray, th.OverviewHeader .OverviewControl {
+        color: var(--table-text-color);
+    }
+    .DataTable thead th.DashboardHeader .ColumnSettingsTrigger, .TableSmall thead th.OverviewHeader .ColumnSettingsTrigger {
+        border-radius: 3px;
+    }
+    .DataTable thead th.DashboardHeader .ColumnSettingsTrigger i, .TableSmall thead th.OverviewHeader .ColumnSettingsTrigger i {
+        color: var(--gray-darker);
+    }
+    .FilterActive .ColumnSettingsTrigger, .ColumnSettingsTrigger:hover, .ColumnSettingsTrigger.Active {
+        background: var(--icon-hover-color);
+    }
+    .ColumnSettingsTrigger i, .ColumnSettingsTrigger.Active i {
+        color: #333333;
+    }
+    .ColumnSettingsBox {
+        background-color: var(--white);
+        border: var(--border-width) var(--border-solid) var(--pill-color-selected);
+        border-radius: var(--border-radius-sm);
+        box-shadow: var(--menu-box-shadow);
+    }
+    .ColumnSettingsBox div.InputField_InputContainer .InputField_ClearSearch {
+        background: transparent;
+    }
+    .ColumnSettingsBox span.SelectedValue a {
+        background: #AAAAAA;
+        border-radius: 14px;
+        color: #FFFFFF;
+    }
+    .ColumnSettingsBox span.SelectedValue a:hover {
+        background: #888;
+    }
+    td i, td a > i.fa {
+        color: var(--gray-dark);
+    }
+    tr:hover td i, tr:hover td a i, td a:hover i {
+        color: var(--gray-darker);
+    }
+    .table-icon-hover-md {
+        border-radius: var(--border-radius-xs);
+    }
+    .table-icon-hover-md:hover {
+        background: var(--primary-color);
+    }
+    .table-icon-hover-md:hover i {
+        color: var(--white);
+    }
+    .InnerMainBoxContent .Content dl dd table {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-lg);
+    }
+    .ui-menu.ui-widget.ui-widget-content {
+        border: none !important;
+        border-radius: var(--border-radius-sm);
+        box-shadow: var(--menu-box-shadow);
+    }
+    .ui-menu.ui-widget.ui-widget-content .ui-menu-item:hover {
+        background: none;
+    }
+    .ui-menu .ui-menu-item a {
+        font-weight: var(--medium);
+        color: var(--main-font-color);
+        border-radius: var(--border-radius-xs);
+    }
+    .LinkTable .Content .DataTable tr td {
+        border: none;
+    }
+}

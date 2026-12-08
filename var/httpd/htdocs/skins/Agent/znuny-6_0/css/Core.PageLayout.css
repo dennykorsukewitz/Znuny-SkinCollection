@@ -1,0 +1,60 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-6_0_48, skin "znuny-6_0", file "Core.PageLayout.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .LayoutPopup > .Header {
+        border-bottom: 1px solid #ddd;
+        background-color: #f6f6f6;
+    }
+    .LayoutPopup > .Header h1 {
+        font-weight: bold;
+    }
+    .LayoutPopup .Notice {
+        color: red;
+    }
+    .LayoutPopup > .Content {
+        background-color: #fff;
+    }
+    .LayoutPopup > .Footer {
+        border-top: 1px solid #eee;
+    }
+    .ItemListGrid > li.FilterMessage {
+        color: #777;
+    }
+    .ItemListGrid > li > a {
+        background: #eee;
+        border: 1px solid #eee;
+    }
+    .ItemListGrid > li > a:not(.Disabled):hover, .ItemListGrid > li > a.Active {
+        background: #e9e9e9;
+        border-color: #ccc;
+    }
+    .ItemListGrid > li span.Icons {
+        border: 1px solid #ccc;
+        border-radius: 30px;
+    }
+    .ItemListGrid.WithIcons > li a:not(.Disabled):hover span.Icons, .ItemListGrid.WithIcons > li a:not(.Disabled):hover span.Icons i.Icon2 {
+        background: #ddd;
+    }
+    .ItemListGrid.WithIcons > li span.Icons i {
+        color: #888;
+    }
+    .ItemListGrid.WithIcons > li span.Icons i.Icon2 {
+        background: #eee;
+        border: 1px solid #bbb;
+        border-radius: 20px;
+    }
+    .ItemListGrid > li span.Description {
+        color: #555;
+    }
+}

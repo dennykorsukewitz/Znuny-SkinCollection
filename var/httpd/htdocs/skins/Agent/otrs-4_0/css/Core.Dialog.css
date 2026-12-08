@@ -1,0 +1,51 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-4_0_34, skin "otrs-4_0", file "Core.Dialog.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #Overlay {
+        background-color: #000;
+    }
+    .Dialog {
+        background: #FFF;
+    }
+    .Dialog > .Header {
+        background: #eee;
+        border-bottom: 1px solid #CCC;
+    }
+    .Dialog > .Header .Close {
+        color: #000;
+    }
+    .Dialog > .Header h1 {
+        font-weight: normal;
+    }
+    .Dialog > .Content > .InnerContent {
+        background: #FFF;
+    }
+    .Dialog > .Content > .ContentFooter {
+        background: #e5e5e5;
+        border-top: 1px solid #CCC;
+    }
+    .Dialog > .Footer {
+        background: #eee;
+        border-top: 1px solid #CCC;
+    }
+    .Dialog .Buttons {
+        background: #ddd;
+        border-top: 1px solid #ccc;
+    }
+    .FilterInputContainer {
+        border-left: 1px solid #ccc;
+        border-right: 1px solid #ccc;
+        background-color: #eee;
+    }
+}

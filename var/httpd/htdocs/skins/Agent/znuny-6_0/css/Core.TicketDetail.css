@@ -1,0 +1,182 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-6_0_48, skin "znuny-6_0", file "Core.TicketDetail.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #ArticleTableBody {
+        border-bottom: none;
+    }
+    #ArticleTableBody .Scroller {
+        border: 1px solid #ccc;
+    }
+    #ArticleTableBody .Scroller::-webkit-scrollbar-track {
+        background-color: #F5F5F5;
+        border-left: 1px solid #ccc;
+    }
+    #ArticleTableBody .Scroller::-webkit-scrollbar {
+        background-color: #F5F5F5;
+    }
+    #ArticleTableBody .Scroller::-webkit-scrollbar-thumb {
+        background-color: #bbb;
+    }
+    #ArticleTableBody .Scroller .DataTable {
+        border: 0px;
+    }
+    .ArticleMailContent .ArticleMeta {
+        background: #fff;
+        border-top: 1px solid #ddd !important;
+    }
+    .Avatar {
+        border: 1px solid #eee;
+        background: #fff;
+    }
+    .Outgoing .ArticleMailContentHTMLWrapper:before, .Incoming .ArticleMailContentHTMLWrapper:before, .Outgoing .ArticleHTML:before, .Incoming .ArticleHTML:before, .Outgoing .ArticleBody:before, .Incoming .ArticleBody:before, .Outgoing .ArticleMailContentHTMLWrapper:after, .Incoming .ArticleMailContentHTMLWrapper:after, .Outgoing .ArticleHTML:after, .Incoming .ArticleHTML:after, .Outgoing .ArticleBody:after, .Incoming .ArticleBody:after {
+        border-color: rgba(255, 255, 255, 0);
+        border: solid transparent;
+    }
+    .Outgoing .ArticleMailContentHTMLWrapper:before, .Incoming .ArticleMailContentHTMLWrapper:before, .Outgoing .ArticleHTML:before, .Incoming .ArticleHTML:before, .Outgoing .ArticleBody:before, .Incoming .ArticleBody:before {
+        border-right-color: #fff;
+        border-width: 10px;
+    }
+    .Outgoing .ArticleMailContentHTMLWrapper:after, .Incoming .ArticleMailContentHTMLWrapper:after, .Outgoing .ArticleHTML:after, .Incoming .ArticleHTML:after, .Outgoing .ArticleBody:after, .Incoming .ArticleBody:after {
+        border-width: 13px;
+    }
+    .Outgoing .ArticleMailContentHTMLWrapper:after, .Outgoing .ArticleHTML:after, .Outgoing .ArticleBody:after {
+        border-right-color: #eee;
+    }
+    .Incoming .ArticleMailContentHTMLWrapper:after, .Incoming .ArticleHTML:after, .Incoming .ArticleBody:after {
+        border-left-color: #eee;
+    }
+    .Incoming .ArticleMailContentHTMLWrapper:before, .Incoming .ArticleHTML:before, .Incoming .ArticleBody:before {
+        border-left-color: #fff;
+        border-right-color: transparent;
+    }
+    .Incoming.NotVisibleForCustomer .ArticleMailContentHTMLWrapper:after, .Incoming.NotVisibleForCustomer .ArticleHTML:after, .Incoming.NotVisibleForCustomer .ArticleBody:after {
+        border-left-color: #ffcccc;
+    }
+    .Outgoing.NotVisibleForCustomer .ArticleMailContentHTMLWrapper:after, .Outgoing.NotVisibleForCustomer .ArticleHTML:after, .Outgoing.NotVisibleForCustomer .ArticleBody:after {
+        border-right-color: #ffcccc;
+    }
+    .ArticleSenderInitials span {
+        color: #CCC;
+    }
+    .ArticleMailContent iframe {
+        background: #fff;
+    }
+    .ControlRow .Icons a.Active {
+        background: #5D5D5D;
+    }
+    .ControlRow .Icons a:hover {
+        background-color: #ccc;
+    }
+    .ControlRow .Icons a i {
+        color: #777;
+    }
+    .ControlRow .Icons a.Active i {
+        color: #fff;
+    }
+    .ControlRow .ArticleFilter.Icons .Active span {
+        background-position: 0 -16px;
+    }
+    .AttachmentElement {
+        border-bottom: 1px solid #E6E6E6;
+    }
+    .AttachmentElement:last-child {
+        border-bottom: 0px;
+    }
+    .AttachmentElement h3 {
+        font-weight: bold;
+    }
+    .ItemRow a {
+        color: #000;
+    }
+    .ItemRow a:hover {
+        color: #666;
+    }
+    #ArticleTable.DataTable tbody td {
+        border-right-style: dashed;
+    }
+    #ArticleTable.DataTable tbody td:last-child {
+        border-right: 0px;
+    }
+    .UseArticleColors tr:nth-child(even) td {
+        background: #fff;
+        border-color: #ccc;
+        border-bottom: 1px solid #eee;
+    }
+    .UseArticleColors tr.NotVisibleForCustomer > td {
+        background: #FFCCCC !important;
+        border-bottom-color: #e7abab;
+        border-color: #e7abab;
+    }
+    .UseArticleColors tr.system > td {
+        background: #fff7be !important;
+        border-bottom-color: #ffef80;
+        border-color: #ffef80;
+    }
+    .ArticleMailContent iframe, .ArticleMailContent .ArticleBody, .ArticleMailContent .ArticleHTML, .ArticleMailContent .ArticleMeta {
+        border: 2px solid #eee;
+        border-radius: 3px;
+    }
+    .UseArticleColors #ArticleItems .NotVisibleForCustomer .ArticleMailContent iframe, .UseArticleColors #ArticleItems .NotVisibleForCustomer .ArticleMailContent .ArticleBody, .UseArticleColors #ArticleItems .NotVisibleForCustomer .ArticleMailContent .ArticleHTML, .UseArticleColors #ArticleItems .NotVisibleForCustomer .ArticleMailContent .ArticleMeta {
+        border: 2px solid #FFCCCC;
+    }
+    .UseArticleColors .Incoming.NotVisibleForCustomer .ArticleMailContentHTMLWrapper:after, .UseArticleColors .Incoming.NotVisibleForCustomer .ArticleHTML:after, .UseArticleColors .Incoming.NotVisibleForCustomer .ArticleBody:after {
+        border-left-color: #ffcccc;
+    }
+    .UseArticleColors .Outgoing.NotVisibleForCustomer .ArticleMailContentHTMLWrapper:after, .UseArticleColors .Outgoing.NotVisibleForCustomer .ArticleHTML:after, .UseArticleColors .Outgoing.NotVisibleForCustomer .ArticleBody:after {
+        border-right-color: #ffcccc;
+    }
+    .UseArticleColors #ArticleItems .system .ArticleMailContent iframe, .UseArticleColors #ArticleItems .system .ArticleMailContent .ArticleBody, .UseArticleColors #ArticleItems .system .ArticleMailContent .ArticleHTML, .UseArticleColors #ArticleItems .system .ArticleMailContent .ArticleMeta {
+        border: 2px solid #ffef80;
+    }
+    .UseArticleColors .Incoming.system .ArticleMailContentHTMLWrapper:after, .UseArticleColors .Incoming.system .ArticleHTML:after, .UseArticleColors .Incoming.system .ArticleBody:after {
+        border-left-color: #ffef80;
+    }
+    .UseArticleColors .Outgoing.system .ArticleMailContentHTMLWrapper:after, .UseArticleColors .Outgoing.system .ArticleHTML:after, .UseArticleColors .Outgoing.system .ArticleBody:after {
+        border-right-color: #ffef80;
+    }
+    .UseArticleColors #ArticleTable a {
+        color: #000;
+    }
+    .UseArticleColors #ArticleTable i.fa-spin {
+        color: #333;
+    }
+    .UseArticleColors .agent-phone > td, .UseArticleColors .agent-phone .Header {
+        background: #d1e8d1 !important;
+    }
+    .UseArticleColors .agent-email-external > td, .UseArticleColors .agent-email-external .Header {
+        background: #D3E5B5 !important;
+    }
+    .UseArticleColors .agent-email-internal > td, .UseArticleColors .agent-email-internal .Header {
+        background: #ffd1d1 !important;
+    }
+    .UseArticleColors .agent-note-external > td, .UseArticleColors .agent-note-external .Header {
+        background: #d1d1d1 !important;
+    }
+    .UseArticleColors .agent-note-internal > td, .UseArticleColors .agent-note-internal .Header {
+        background: #FFCCCC !important;
+    }
+    .UseArticleColors .system-note-internal > td, .UseArticleColors .system-note-internal .Header, .UseArticleColors .system-note-external > td, .UseArticleColors .system-note-external .Header, .UseArticleColors .system-note-report > td, .UseArticleColors .system-note-report .Header, .UseArticleColors .system-email-external > td, .UseArticleColors .system-email-external .Header, .UseArticleColors .system-email-internal > td, .UseArticleColors .system-email-internal .Header, .UseArticleColors .system-email-notification-int > td, .UseArticleColors .system-email-notification-int .Header, .UseArticleColors .system-email-notification-ext > td, .UseArticleColors .system-email-notification-ext .Header {
+        background: #ffffd1 !important;
+    }
+    .UseArticleColors .customer-webrequest > td, .UseArticleColors .customer-webrequest .Header, .UseArticleColors .customer-email-external > td, .UseArticleColors .customer-email-external .Header, .UseArticleColors .customer-note-external > td, .UseArticleColors .customer-note-external .Header, .UseArticleColors .customer-phone > td, .UseArticleColors .customer-phone .Header {
+        background: #D4DEFC !important;
+    }
+    .UseArticleColors .agent-phone:hover > td, .UseArticleColors .agent-email-external:hover > td, .UseArticleColors .agent-email-internal:hover > td, .UseArticleColors .agent-note-external:hover > td, .UseArticleColors .agent-note-internal:hover > td, .UseArticleColors .system-note-internal:hover > td, .UseArticleColors .system-note-external:hover > td, .UseArticleColors .system-note-report:hover > td, .UseArticleColors .system-email-external:hover > td, .UseArticleColors .system-email-internal:hover > td, .UseArticleColors .customer-webrequest:hover > td, .UseArticleColors .customer-email-external:hover > td, .UseArticleColors .customer-note-external:hover > td, .UseArticleColors .customer-phone:hover > td {
+        background: #FCB24B !important;
+    }
+    .ArticleAttachments li {
+        background: #e8e8e8;
+        color: #777;
+    }
+}

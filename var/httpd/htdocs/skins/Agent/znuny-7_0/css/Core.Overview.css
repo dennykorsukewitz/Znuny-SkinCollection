@@ -1,0 +1,73 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Overview.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .Overview {
+        background: var(--main-bg-color);
+    }
+    .Overview > li {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-top: none;
+    }
+    .Overview > li:nth-child(odd) {
+        background: var(--white);
+    }
+    .Overview > li:last-child {
+        border-bottom-left-radius: var(--border-radius-sm);
+        border-bottom-right-radius: var(--border-radius-sm);
+    }
+    .Overview input.Checkbox:hover {
+        border-color: var(--success-color);
+    }
+    .Overview > li ul.InlineActions li form div.InputField_Container .InputField_InputContainer input {
+        color: var(--white);
+    }
+    .Overview > li ul.InlineActions li form div.InputField_Container .InputField_InputContainer input:focus {
+        border-color: var(--gray-dark-semi);
+    }
+    .level-filter-view {
+        color: initial;
+    }
+    ul.QueueOverviewList, ul.ServiceOverviewList {
+        background: var(--main-bg-color);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+    }
+    ul.QueueOverviewList li a, ul.ServiceOverviewList li a {
+        font-weight: var(--medium);
+        color: var(--main-font-color);
+        background: var(--white);
+        border-radius: var(--border-radius-sm);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    ul.QueueOverviewList li a:hover, ul.ServiceOverviewList li a:hover {
+        border: var(--border-width) var(--border-solid) var(--primary-color-darker);
+        color: var(--white);
+        background: var(--primary-color-darker);
+    }
+    .QueueOverview a.Active, .QueueOverview .Active > a, .ServiceOverview a.Active, .ServiceOverview .Active> a {
+        border: 1.5px var(--border-solid) var(--primary-color);
+        background: var(--primary-color-rgb);
+        font-weight: var(--bold);
+    }
+    ul.InlineActions {
+        background-color: var(--inlactions-bg-color);
+        border-bottom-left-radius: var(--border-radius-md);
+    }
+    ul.InlineActions li, ul.InlineActions li a {
+        color: var(--inlactions-text-color) !important;
+    }
+    ul.InlineActions li:hover > a {
+        color: blue;
+    }
+}

@@ -1,0 +1,150 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-3_0_22, skin "otrs-3_0", file "Core.Widget.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    ul.Tablelike {
+        border: 1px solid #CCC;
+    }
+    ul.Tablelike li {
+        background-color: #FFF;
+        border-radius: 3px;
+    }
+    ul.Tablelike li:nth-child(even) {
+        background-color: #F5F5F5;
+    }
+    ul.Tablelike li:hover {
+        background: url(../img/table_small_hover_bg.png) repeat-x center;
+    }
+    ul.Tablelike li:hover a {
+        color: #000;
+    }
+    ul.Tablelike li.Header {
+        color: #4B4B4B;
+        background: #EEE url("../img/SmallDarkGradient.png") repeat-x;
+        border-top: 1px solid #FFF;
+        border-bottom: 1px solid #BBB;
+        border-radius: 0;
+    }
+    ul.Tablelike li.Header + li {
+        border-top: 1px solid #EEE;
+    }
+    .WidgetSimple {
+        border: 1px solid #CCC;
+        border-radius: 2px;
+        background: #eee url(../img/widget_bg_100.png) repeat-x;
+    }
+    .WidgetSimple > .Header, .WidgetSimple.Collapsed.AnimationRunning > .Header {
+        border: 1px solid #FFF;
+        border-bottom: 1px solid #CCC;
+        border-top-left-radius: 2px;
+        border-top-right-radius: 2px;
+    }
+    .WidgetSimple > .Content {
+        border: 1px solid #FFF;
+        border-bottom: none;
+        border-bottom-right-radius: 2px;
+        border-bottom-left-radius: 2px;
+    }
+    .ActionMenu {
+        background: #FFF;
+        border-left: 1px solid #CCC;
+        border-bottom: 1px solid #CCC;
+        border-bottom-left-radius: 2px;
+    }
+    .RTL .ActionMenu {
+        border-left: none;
+        border-right: 1px solid #DDD;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 2px;
+    }
+    .WidgetAction.Toggle {
+        background: url(../img/toggle_arrow.png) no-repeat 0 0;
+    }
+    .ActionList p {
+        color: #888;
+    }
+    .CallForAction {
+        background: #F3F3F3 url(../img/SmallDarkGradient.png) repeat-x;
+        border: 1px solid #999;
+        border-bottom: 1px solid #888;
+        box-shadow: 0 1px 0 #E6E6E6;
+        border-radius: 3px;
+    }
+    .CallForAction::-moz-focus-inner {
+        border: 0;
+    }
+    .CallForAction:hover {
+        color: #000;
+        border-color: #696969;
+    }
+    .CallForAction span {
+        color: #333;
+        font-weight: bold;
+        border: 1px solid #FFF;
+        border-bottom: none;
+        border-radius: 3px;
+        text-shadow: 0 1px 0 #FFF;
+    }
+    .CallForAction:active {
+        background-color: #DDD;
+        box-shadow: none;
+    }
+    .SearchBox input[type='text'] {
+        border-color: #999;
+        border-radius: 3px 0 0 3px;
+        border-right: none;
+    }
+    .SearchBox button {
+        color: #333;
+        background: #F3F3F3 url(../img/SmallDarkGradient.png) repeat-x;
+        border: 1px solid #888;
+        border-radius: 0 3px 3px 0;
+        text-shadow: 0 1px 0 #FFF;
+    }
+    .DropPlaceholder {
+        border: 1px dashed #DDD;
+        background: #EEE url(../img/dnd_placeholder_bg.png);
+    }
+    #ProgressBar li {
+        border-style: solid;
+        border-width: 1px 0;
+        border-color: #CCC;
+        background-color: #EEE;
+        background: -moz-linear-gradient(top, #FFF, #EEE);
+        background: -webkit-gradient(linear, 0 0, 0 100%, from(#FFF), to(#EEE));
+        background: linear-gradient(top, #FFF, #EEE);
+    }
+    #ProgressBar li a {
+        color: #484848;
+        text-shadow: 1px solid #FCFCFC;
+        border-style: solid;
+        border-width: 1px 0;
+        border-color: #F4F4F4;
+        background: url(../img/ProgressBarIsolator.png) no-repeat left 6px;
+    }
+    #ProgressBar .Active + li a {
+        background: none;
+    }
+    #ProgressBar .Visited {
+        background-color: #DDD;
+        background: -moz-linear-gradient(top, #EEE, #DDD);
+        background: -webkit-gradient(linear, 0 0, 0 100%, from(#EEE), to(#FFF));
+        background: linear-gradient(top, #EEE, #DDD);
+    }
+    #ProgressBar .Visited.Active {
+        border-right-color: #CCC;
+    }
+    #ProgressBar .Visited.Active a {
+        border-right-color: #EEE;
+    }
+}

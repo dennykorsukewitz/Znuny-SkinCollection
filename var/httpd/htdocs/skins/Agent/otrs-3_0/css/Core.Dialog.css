@@ -1,0 +1,53 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-3_0_22, skin "otrs-3_0", file "Core.Dialog.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #Overlay {
+        background-color: #000;
+    }
+    .Dialog {
+        background: #FFF;
+        box-shadow: 2px 2px 5px #000;
+        border-radius: 8px;
+    }
+    .Dialog > .Header {
+        background: #888 url(../img/GradientSmall.png) repeat-x;
+        border-bottom: 1px solid #CCC;
+        border-top-left-radius: 8px;
+        border-top-right-radius: 8px;
+    }
+    .Dialog > .Header .Close {
+        background: url(../img/dialog_close.png) no-repeat;
+    }
+    .Dialog > .Header .Close:hover {
+        background-position: bottom;
+    }
+    .Dialog > .Header h1 {
+        font-weight: normal;
+    }
+    .Dialog > .Content > .InnerContent {
+        background: #FFF;
+    }
+    .Dialog > .Content > .ContentFooter {
+        background: #888 url(../img/GradientSmall.png) repeat-x;
+        border-top: 1px solid #CCC;
+        border-bottom-right-radius: 8px;
+        border-bottom-left-radius: 8px;
+    }
+    .Dialog > .Footer {
+        background: #888 url(../img/GradientSmall.png) repeat-x;
+        border-top: 1px solid #CCC;
+        border-bottom-right-radius: 8px;
+        border-bottom-left-radius: 8px;
+    }
+}

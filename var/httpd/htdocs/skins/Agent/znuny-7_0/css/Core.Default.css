@@ -7,29 +7,383 @@ did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
 */
 
 /**
- * @package     Skin "Znuny 7.0 (Znuny Redesign)"
- * @section     Header & Card Overrides
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Default.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
  */
 
-@media screen, projection, tv, handheld {
-
-    #Header {
-        background: #ffffff;
-        box-shadow: 0 2px 10px rgba(37, 28, 23, 0.06);
-        border-bottom: 1px solid #e0e0e0;
+@media screen,projection,tv,handheld {
+    body {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+        background: var(--main-bg-color);
     }
-
-    .WidgetSimple {
-        border: 1px solid #e8e5e2;
-        border-radius: 12px;
-        box-shadow: 0 2px 8px rgba(37, 28, 23, 0.04);
+    .ResponsiveSidebarContainer {
+        background: rgba(22, 22, 22, 0.7);
     }
-
-    .WidgetSimple > .Header,
-    .WidgetSimple.Collapsed.AnimationRunning > .Header {
-        background: #fbfafa;
-        border-bottom: 1px solid #efefef;
-        border-radius: 12px 12px 0 0;
+    .ResponsiveHandle {
+        color: var(--black);
+        background: transparent;
+        background-color: transparent;
     }
-
+    #ResponsiveSidebarNotification {
+        color: #ccc;
+    }
+    #AjaxErrorDialogInner .Icon {
+        border-radius: 50px;
+        background: #f92;
+        color: #fff;
+    }
+    #AjaxErrorDialogInner .CommunicationError .Icon {
+        background: #b8384e;
+    }
+    #AjaxErrorDialogInner .Icon.Green {
+        background: green;
+    }
+    #AjaxErrorDialogInner .FullErrorMessage {
+        color: red;
+    }
+    .Dialog .InnerContent .Waiting {
+        background: #fff;
+    }
+    a {
+        color: var(--primary-color);
+    }
+    a:hover, a:focus {
+        color: var(--primary-color-darker);
+    }
+    h1 {
+        font-weight: bold;
+    }
+    h2 {
+        font-weight: normal;
+    }
+    h3 {
+        color: #333;
+    }
+    h4 {
+        color: #333;
+        font-weight: bold;
+    }
+    h5 {
+        color: #333;
+    }
+    code {
+        font-family: monospace;
+        font-weight: var(--medium);
+    }
+    strong {
+        font-weight: var(--bold);
+    }
+    dt {
+        font-weight: var(--medium);
+        color: var(--black);
+    }
+    dl > div > dt {
+        font-weight: var(--bold);
+    }
+    .Confirmation, .Confirmation i, i.Confirmation {
+        color: var(--confirmation-color);
+    }
+    .Info:not(i.fa):not(td) {
+        background: var(--alert-info-bg-color);
+        border: 1px solid var(--alert-info-border-color);
+    }
+    .Info i, i.Info {
+        color: var(--alert-info-icon-color);
+    }
+    .Error:not(i.fa):not(td) {
+        background: var(--alert-error-bg-color);
+        border: 1px solid var(--alert-error-border-color);
+    }
+    .Error i, i.Error, .Error i.Error {
+        color: var(--alert-error-icon-color);
+    }
+    .Success:not(i.fa):not(td) {
+        background: var(--alert-success-bg-color);
+        border: 1px solid var(--alert-success-border-color);
+    }
+    .Success i, i.Success {
+        color: var(--alert-success-icon-color);
+    }
+    .Warning:not(i.fa):not(td) {
+        background: var(--alert-warning-bg-color);
+        border: 1px solid var(--alert-warning-border-color);
+    }
+    .MasterAction > td > .Info, .MasterAction > td > .Error, .MasterAction > td > .Success, .MasterAction > td > .Warning {
+        border-radius: var(--border-radius-xs);
+    }
+    .MainBox .WidgetSimple p.Warning, .MainBox .WidgetSimple p.Error {
+        background: none;
+        border: 0;
+        color: var(--warning-color);
+    }
+    .Warning i {
+        color: var(--alert-warning-icon-color);
+    }
+    .Notice {
+        background: var(--alert-notice-bg-color);
+        border: 1px solid var(--alert-notice-border-color);
+    }
+    .Notice i {
+        color: var(--alert-notice-icon-color);
+    }
+    .ErrorBox, .SuccessBox {
+        border-radius: var(--border-radius-xs);
+    }
+    .ErrorBox {
+        color: var(--alert-error-icon-color);
+        background: var(--alert-error-bg-color);
+        border-color: var(--alert-error-border-color);
+    }
+    .SuccessBox {
+        color: var(--alert-success-icon-color);
+        background: var(--alert-success-bg-color);
+        border-color: var(--alert-success-border-color);
+    }
+    .ErrorBox span a, .SuccessBox span a {
+        color: var(--white);
+        border-bottom: var(--border-width) var(--border-solid) rgba(255, 255, 255, 0.5);
+    }
+    .ErrorBox span a:hover, .SuccessBox span a:hover {
+        border-color: #fff;
+    }
+    .SpacingTopSmall {
+        background: var(--white);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-md);
+    }
+    .MainBox {
+        background: var(--main-bg-color);
+    }
+    .OverviewBox {
+        background-color: var(--main-bg-color);
+    }
+    .MainBox > h1 {
+        font-weight: var(--semi-bold);
+    }
+    .AsteriskExplanation {
+        color: #999;
+    }
+    .OverviewBox > h1 {
+        font-weight: var(--semi-bold);
+    }
+    .OverviewBox > h1 > .overview-breadcrumb {
+        font-weight: var(--normal);
+    }
+    .OverviewBox > h1 > .overview-breadcrumb > div:nth-child(odd) {
+        color: var(--main-font-color);
+    }
+    .BreadCrumb {
+        font-weight: var(--semi-bold);
+        background: transparent;
+        box-shadow: none;
+    }
+    .BreadCrumb li i {
+        color: var(--bread-crumb);
+    }
+    .BreadCrumb li > span {
+        color: var(--bread-crumb-active);
+        font-weight: var(--semi-bold);
+    }
+    .BreadCrumb li:last-child a {
+        color: var(--bread-crumb-active);
+    }
+    .BreadCrumb li:first-child a i {
+        color: #777;
+    }
+    .BreadCrumb li:first-child a:hover i {
+        color: #333;
+    }
+    .BreadCrumb a {
+        color: var(--bread-crumb);
+    }
+    .Flag span {
+        border-radius: var(--border-radius-xs);
+        background-color: var(--color-flag-default);
+    }
+    .Flag span.Escalated {
+        background-color: #ff505e;
+    }
+    .Flag span.New {
+        background-color: #8bef4d;
+    }
+    .Flag span.Warning {
+        background-color: #ffdd50;
+    }
+    span.UnreadArticles, div.UnreadArticles {
+        font-weight: normal;
+    }
+    span.UnreadArticles i, div.UnreadArticles i {
+        color: var(--border-color);
+    }
+    span.UnreadArticles i:first-child, div.UnreadArticles i:first-child {
+        color: var(--border-color);
+    }
+    span.UnreadArticles.Remarkable i, div.UnreadArticles.Remarkable i {
+        color: var(--color-icon-favorite);
+    }
+    span.UnreadArticles.Ordinary, div.UnreadArticles.Ordinary {
+        color: var(--border-color);
+    }
+    tbody tr:hover span.UnreadArticles i {
+        color: #fff;
+    }
+    span.ImportantArticles {
+        color: var(--warning-color);
+    }
+    span.ImportantArticles i {
+        color: var(--warning-color);
+    }
+    #ChartTooltip {
+        background: #000;
+        color: #FFF;
+        border-radius: 8px;
+    }
+    .DatepickerIcon i {
+        color: var(--gray-dark-semi);
+    }
+    td.Highlight a.ui-state-default {
+        border: 1px solid var(--primary-color-calendar) !important;
+        background: var(--primary-color-calendar) !important;
+    }
+    .ui-autocomplete .ui-menu-item-wrapper.ui-state-active {
+        border: 0px;
+    }
+    .ui-menu-item:hover, .ui-menu-item:focus, .ui-menu-item:active, .ui-autocomplete .ui-menu-item-wrapper.ui-state-active {
+        background: #eee;
+    }
+    .ArticleBody {
+        font-weight: var(--medium);
+        color: var(--black);
+        background: var(--white);
+    }
+    .ArticleHTML {
+        background: #FFF;
+    }
+    .ui-menu-item {
+        font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    .ui-menu .ui-menu-item a {
+        border: 0px;
+    }
+    .ui-corner-all {
+        border-radius: 0px !important;
+    }
+    .ui-widget-header {
+        background: none !important;
+        border: 0 !important;
+    }
+    .ui-widget.ui-widget-content {
+        border-radius: var(--border-radius-sm) !important;
+        border: var(--border-width) var(--border-solid) var(--border-color) !important;
+        background-color: var(--white);
+    }
+    .ui-state-default, .ui-widget-content .ui-state-default, .ui-widget-header .ui-state-default {
+        background: none !important;
+        border: 0 !important;
+        border-radius: var(--border-radius-sm);
+        color: var(--black);
+        font-weight: var(--normal);
+    }
+    .ui-state-hover, .ui-widget-content .ui-state-hover, .ui-widget-header .ui-state-hover, .ui-state-focus, .ui-widget-content .ui-state-focus, .ui-widget-header .ui-state-focus {
+        background: var(--gray-light-semi);
+    }
+    .nvtooltip {
+        border: 0px !important;
+    }
+    .OTRSBusinessRequiredDialog {
+        background: url(../img/logo-business.png) no-repeat top center;
+    }
+    body > div.MetaFloater {
+        background: #fff;
+        box-shadow: 2px 1px 3px #aaa;
+        border: 1px solid #eee;
+        border-top: 30px solid #eee;
+    }
+    body > div.MetaFloater:after, body > div.MetaFloater:before {
+        border: solid transparent;
+    }
+    body > div.MetaFloater:after {
+        border-bottom-color: #eee;
+        border-width: 15px;
+    }
+    body > div.MetaFloater.Bottom:after {
+        border-color: rgba(255, 255, 255, 0);
+        border-top-color: #fff;
+    }
+    body > div.MetaFloater:before {
+        border-color: rgba(170, 170, 170, 0);
+        border-bottom-color: #aaa;
+        border-width: 16px;
+    }
+    body > div.MetaFloater.Bottom:before {
+        border-color: rgba(170, 170, 170, 0);
+        border-top-color: #aaa;
+    }
+    body > div.MetaFloater > a {
+        color: #555;
+    }
+    body > div.MetaFloater > div.NoPreview {
+        color: #777;
+    }
+    body > div.MetaFloater > div.NoPreview i {
+        color: #777;
+    }
+    #FileUpload, .FileUpload {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+    }
+    input::-webkit-file-upload-button:hover {
+        color: var(--btn-primary-text-hover);
+        background: var(--primary-color-darker);
+    }
+    input#FileUpload[type="file"]:before {
+        border: none;
+        border-radius: 8px;
+        font-weight: var(--semi-bold);
+        color: var(--btn-primary-text);
+        background: var(--primary-color);
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+    }
+    input#FileUpload[type="file"]:hover:before {
+        color: var(--btn-primary-text-hover);
+        background: var(--primary-color-darker);
+        border: var(--border-width) var(--border-solid) var(--primary-color-darker);
+    }
+    input#FileUpload[type="file"]::-webkit-file-upload-button {
+        border: 0;
+    }
+    @supports (-moz-appearance: none) {
+        input[type="file"]::file-selector-button {
+            border: none;
+            border-radius: var(--border-radius-sm);
+            font-weight: var(--semi-bold);
+            color: var(--btn-primary-text);
+            background: var(--primary-color);
+            border: var(--border-width) var(--border-solid) var(--primary-color);
+        }
+        input[type=file]::file-selector-button:hover {
+            color: var(--btn-primary-text-hover);
+            background: var(--primary-color-darker);
+            border: var(--border-width) var(--border-solid) var(--primary-color-darker);
+        }
+    }
+    .AJAXLoader:after, #Canvas .Activity .Loader:after, .Loading > .Header:after, .OverviewControl.Loading .ControlRow:after {
+        font-family: FontAwesome;
+        color: #777;
+    }
+    .BorderStyle {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+    }
+    .border-hover:hover:before {
+        background: var(--primary-color);
+        border-top-right-radius: var(--border-radius-xxl);
+        border-bottom-right-radius: var(--border-radius-xxl);
+    }
+    span.no-background, div.no-background, .card-item div.Field.no-background, .no-background {
+        background: transparent;
+    }
+    .gray-semi-dark {
+        color: var(--gray-dark-semi) !important;
+    }
 }

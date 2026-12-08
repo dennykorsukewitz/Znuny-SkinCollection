@@ -1,0 +1,97 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.OverviewLarge.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    .OverviewLarge {
+        background: var(--main-bg-color);
+    }
+    .OverviewLarge > li ul.InlineActions li {
+        border: none;
+    }
+    .OverviewLarge > li ul.InlineActions li a {
+        color: var(--white);
+    }
+    .OverviewLarge > li ul.InlineActions li:nth-child(even) {
+        background-color: transparent;
+    }
+    .OverviewLarge .Content.ArticleBody {
+        color: var(--text-message-color);
+        font-weight: var(--medium);
+    }
+    .OverviewLarge > li:nth-child(even) .Content {
+        border-left-color: #f5f5f5;
+    }
+    .OverviewLarge li:hover span.UnreadArticles {
+        background-position: 0 -40px;
+    }
+    .OverviewLarge h2 a {
+        color: #000;
+    }
+    .OverviewLarge .Infos table tr.Middle {
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .OverviewLarge .Infos table td {
+        border-left: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .OverviewLarge .Infos table td:first-child {
+        border-left: none;
+    }
+    .OverviewLarge .ItemActions {
+        color: var(--black);
+        font-weight: var(--normal);
+        background: var(--color-ticket-header);
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .OverviewLarge .Preview > ul:first-child {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-md);
+    }
+    .OverviewLarge .Preview > ul:first-child > li {
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .OverviewLarge .Preview>ul li:first-child {
+        border-radius: 0;
+        border-top-right-radius: var(--border-radius-md);
+        border-top-left-radius: var(--border-radius-md);
+    }
+    .OverviewLarge .Preview>ul li:last-child {
+        border-radius: 0;
+        border-bottom-right-radius: var(--border-radius-md);
+        border-bottom-left-radius: var(--border-radius-md);
+        border-bottom: 0;
+    }
+    .OverviewLarge .Preview li {
+        font-weight: var(--normal);
+        color: var(--black);
+    }
+    .OverviewLarge ul li:first-child h3 {
+        border-top-left-radius: var(--border-radius-md);
+        border-top-right-radius: var(--border-radius-md);
+    }
+    .OverviewLarge .Preview h3 {
+        font-weight: var(--medium);
+        color: var(--table-text-color);
+        background: var(--gray-light-semi);
+    }
+    .OverviewLarge .Preview li.Active h3 {
+        background: var(--email-info) !important;
+        border-color: var(--border-color);
+    }
+    .OverviewLarge .Preview h3 a {
+        color: var(--ticket-subject);
+    }
+    .OverviewLarge .Preview h3 .Subject, .OverviewLarge .Preview h3 .DateTime {
+        color: var(--ticket-subject);
+    }
+}

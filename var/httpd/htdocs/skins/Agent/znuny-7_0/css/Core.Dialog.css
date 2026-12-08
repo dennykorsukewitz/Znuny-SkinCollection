@@ -1,0 +1,216 @@
+/*
+Copyright (C) 2026 Denny Korsukewitz
+
+This software comes with ABSOLUTELY NO WARRANTY. For details, see
+the enclosed file COPYING for license information (AGPL). If you
+did not receive this file, see https://www.gnu.org/licenses/agpl-3.0.txt.
+*/
+
+/**
+ * Generated from Znuny release rel-7_0_19, skin "znuny-7_0", file "Core.Dialog.css".
+ * Only rules compatible with Znuny 7.5 are kept (visual properties, selectors present in 7.5).
+ */
+
+@media screen,projection,tv,handheld {
+    #Overlay {
+        background-color: #000;
+    }
+    .Dialog {
+        background: var(--white);
+        border-radius: var(--border-radius-sm);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .Dialog > .Header {
+        background: var(--main-bg-color);
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .Dialog > .Header .Close {
+        border-radius: var(--border-radius-xxs);
+    }
+    .Dialog > .Header .Close i {
+        color: var(--black);
+    }
+    .Dialog > .Header .Close:hover {
+        background: var(--icon-hover-color-medium);
+    }
+    .Dialog > .Header h1 {
+        color: var(--black);
+        font-weight: var(--medium);
+    }
+    .Dialog > .Content > .InnerContent {
+        background: var(--white);
+    }
+    .Dialog > .Footer {
+        background: transparent;
+    }
+    .Dialog > .Content + .Footer.SaveButtons {
+        border-top: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .Dialog.Alert .InnerContent .fa {
+        color: var(--warning-color);
+    }
+    .ticket-modal, .TableLike .ticket-modal {
+        font-weight: var(--semi-bold);
+        color: var(--gray-dark);
+    }
+    .modal-col-container.modal-col-wrapper ul > li.Header {
+        background: var(--modal-header-bg);
+        border-bottom: 0;
+    }
+    .Content.modal-col-wrapper.modal-col-container div > ul {
+        border-radius: var(--border-radius-sm);
+        background: var(--modal-header-bg);
+    }
+    .Content.modal-col-wrapper.modal-col-container div > ul:not(:only-child):not(:last-child) {
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+    .Content.modal-col-wrapper.modal-col-container div > ul:not(:only-child):last-child {
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+    }
+    .Content.modal-col-wrapper.modal-col-container > div > ul > li {
+        font-weight: var(--normal);
+    }
+    .Content.modal-col-wrapper.modal-col-container > div > ul > li.Header {
+        font-weight: var(--semi-bold);
+        color: var(--table-text-color);
+        background: var(--gray-light-semi);
+    }
+    .modal-col1, .modal-col2 {
+        border-radius: var(--border-radius-sm);
+    }
+    .modal-col1 > .SaveButtons, .modal-col2 > .SaveButtons {
+        border: 0;
+    }
+    .modal-col1 ul:first-child, .modal-col2 ul:first-child {
+        border-bottom: 0;
+        border-top-left-radius: var(--border-radius-sm);
+        border-top-right-radius: var(--border-radius-sm);
+        background: var(--modal-header-bg);
+    }
+    .modal-col1 ul:last-child, .modal-col2 ul:last-child {
+        border-top: 0;
+        border-bottom-left-radius: var(--border-radius-sm);
+        border-bottom-right-radius: var(--border-radius-sm);
+    }
+    .Dialog .Buttons {
+        background: #ddd;
+        border-top: 1px solid #ccc;
+    }
+    .FilterInputContainer, .LayoutGrid .FilterInputContainer {
+        background: var(--modal-header-bg);
+        border-left: var(--border-width) var(--border-solid) var(--border-color);
+        border-right: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .FilterInputContainer i {
+        color: var(--gray-dark-semi);
+    }
+    .FilterInputContainer input {
+        color: var(--black);
+        background: var(--white);
+        font-weight: var(--medium);
+        border-radius: var(--border-radius-sm);
+    }
+    .cke_dialog_container .cke_dialog {
+        border-radius: var(--border-radius-sm);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_tabs {
+        border-bottom: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_tabs a.cke_dialog_tab {
+        outline: 0;
+        border: 0;
+        background: transparent;
+        color: var(--main-font-color);
+        border-radius: var(--border-radius-xxs);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_tabs a.cke_dialog_tab:hover {
+        background-color: var(--gray-light-semi);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_tabs a.cke_dialog_tab_selected {
+        background: none;
+        border-bottom-color: none;
+        font-weight: var(--bold);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_tabs a.cke_dialog_tab_selected:hover {
+        background-color: transparent;
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_tabs a.cke_dialog_tab_selected::after {
+        background-color: var(--black);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_contents {
+        background-color: transparent;
+        border-top: none;
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_contents input.cke_dialog_ui_input_text, .cke_dialog_container .cke_dialog .cke_dialog_contents textarea.cke_dialog_ui_input_textarea {
+        background-color: var(--white);
+        outline: none;
+        border: var(--border-width) var(--border-solid) var(--border-input-color);
+        border-radius: var(--border-radius-sm) !important;
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_contents a.cke_btn_locked, .cke_dialog_container .cke_dialog .cke_dialog_contents a.cke_btn_unlocked, .cke_dialog_container .cke_dialog .cke_dialog_contents a.cke_btn_reset {
+        border-radius: var(--border-radius-xs);
+        border: none;
+        background-position: center;
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_contents a.cke_btn_locked:hover, .cke_dialog_container .cke_dialog .cke_dialog_contents a.cke_btn_unlocked:hover, .cke_dialog_container .cke_dialog .cke_dialog_contents a.cke_btn_reset:hover {
+        background-color: var(--icon-hover-color-light);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_contents .cke_dialog_ui_radio_input:focus {
+        outline-color: var(--black);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer {
+        background: transparent;
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer .cke_dialog_footer_buttons .cke_dialog_ui_button {
+        border: none;
+        border-radius: var(--border-radius-sm);
+        font-weight: var(--semi-bold);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer .cke_dialog_footer_buttons .cke_dialog_ui_button_cancel {
+        color: var(--btn-cancel-ghost-text);
+        background: transparent;
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer .cke_dialog_footer_buttons .cke_dialog_ui_button_cancel:hover {
+        color: var(--btn-cancel-ghost-text);
+        background: var(--btn-cancel-ghost-bg-hover);
+        border: var(--border-width) var(--border-solid) var(--border-color);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer .cke_dialog_footer_buttons .cke_dialog_ui_button_cancel span {
+        color: var(--btn-cancel-ghost-text);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer .cke_dialog_footer_buttons .cke_dialog_ui_button_ok {
+        color: var(--btn-primary-text);
+        background: var(--primary-color);
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer .cke_dialog_footer_buttons .cke_dialog_ui_button_ok:hover {
+        color: var(--btn-primary-text-hover);
+        background: var(--primary-color-darker);
+        border: var(--border-width) var(--border-solid) var(--primary-color-darker);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_footer .cke_dialog_footer_buttons .cke_dialog_ui_button_ok span {
+        color: var(--btn-primary-text);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_ui_file .cke_dialog_ui_labeled_content.cke_dialog_ui_input_file {
+        border: var(--border-width) var(--border-solid) var(--border-color);
+        border-radius: var(--border-radius-sm);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_ui_fileButton {
+        border: var(--border-width) var(--border-solid) var(--primary-color);
+        border-radius: var(--border-radius-sm);
+        background: transparent;
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_ui_fileButton span {
+        color: var(--black);
+        font-weight: var(--semi-bold);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_ui_fileButton:hover {
+        background: var(--primary-color);
+    }
+    .cke_dialog_container .cke_dialog .cke_dialog_ui_fileButton:hover span {
+        color: var(--white);
+    }
+}

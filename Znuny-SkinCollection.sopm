@@ -13,34 +13,98 @@
         <File Permission="660" Location="doc/de/Znuny-SkinCollection.pdf"/>
         <File Permission="660" Location="doc/en/Znuny-SkinCollection.pdf"/>
         <File Permission="660" Location="Kernel/Config/Files/XML/ZnunySkinCollection.xml"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Color.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Vars.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2_0/css/Core.Color.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2_0/css/Core.Default.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-2_0/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Color.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Dialog.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Footer.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Form.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Header.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.OverviewControl.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.OverviewLarge.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.OverviewMedium.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.OverviewSmall.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.PageLayout.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Table.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.TicketDetail.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.Widget.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-3_0/css/Core.WidgetMenu.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Dialog.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Footer.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Form.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Header.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.OverviewControl.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.OverviewLarge.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.OverviewMedium.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.OverviewSmall.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.PageLayout.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Table.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.TicketDetail.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Tooltip.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.Widget.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-4_0/css/Core.WidgetMenu.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-slim-classic/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-slim-classic/css/Core.Vars.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Dialog.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Footer.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Form.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Header.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.InputFields.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.OverviewControl.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.OverviewLarge.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.OverviewMedium.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.OverviewSmall.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.PageLayout.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Table.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.TicketDetail.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Tooltip.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.Widget.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/otrs-5_0/css/Core.WidgetMenu.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-highcontrast/css/Core.TicketDetail.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory-slim/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-ivory/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0-slim-classic/css/Core.Header.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Default.css"/>
-        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Dialog.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Footer.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Form.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Header.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.InputFields.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Login.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.OverviewControl.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.OverviewLarge.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.OverviewMedium.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.OverviewSmall.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.PageLayout.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Table.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.TicketDetail.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Tooltip.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.Widget.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-6_0/css/Core.WidgetMenu.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Color.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Components.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Default.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Dialog.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.FlexboxModel.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Footer.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Form.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Header.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.InputFields.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Login.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Overview.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.OverviewControl.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.OverviewLarge.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.OverviewMedium.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.OverviewSmall.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.PageLayout.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Table.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.TicketDetail.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Tooltip.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Typography.css"/>
         <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Vars.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.Widget.css"/>
+        <File Permission="660" Location="var/httpd/htdocs/skins/Agent/znuny-7_0/css/Core.WidgetMenu.css"/>
     </Filelist>
 </package>
